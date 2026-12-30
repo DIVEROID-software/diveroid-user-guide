@@ -1,0 +1,1672 @@
+[
+  {
+    "route": "/app3/kr/",
+    "device": "desktop",
+    "locale": "en-US",
+    "javascript": true,
+    "navigationUrl": "http://127.0.0.1:8766/app3/kr/",
+    "title": "DIVEROID App 3.0 사용자 가이드 | DIVEROID",
+    "lang": "ko",
+    "viewport": [
+      1440,
+      900,
+      1440
+    ],
+    "images": 47,
+    "badImages": [],
+    "badAnchors": [],
+    "pageFont": "-apple-system, \"system-ui\", \"Apple SD Gothic Neo\", Pretendard, \"Segoe UI\", sans-serif",
+    "loadedFonts": [],
+    "screenshot": "_handoff/shots_20261230/before/app3_kr.desktop.jpg",
+    "firstNavTarget": "intro",
+    "url": "http://127.0.0.1:8766/app3/kr/#intro",
+    "expected": "http://127.0.0.1:8766/app3/kr/",
+    "documents": [
+      [
+        200,
+        "http://127.0.0.1:8766/app3/kr/"
+      ]
+    ],
+    "httpErrors": [],
+    "browserErrors": [],
+    "requestFailures": []
+  },
+  {
+    "route": "/",
+    "device": "desktop",
+    "locale": "en-US",
+    "javascript": true,
+    "navigationUrl": "http://127.0.0.1:8766/",
+    "title": "DIVEROID User Guide",
+    "lang": "ko",
+    "viewport": [
+      1440,
+      900,
+      1440
+    ],
+    "images": 0,
+    "badImages": [],
+    "badAnchors": [],
+    "pageFont": "\"Spoqa Han Sans Neo\", \"Apple SD Gothic Neo\", \"Noto Sans KR\", \"Malgun Gothic\", sans-serif",
+    "loadedFonts": [
+      "Spoqa Han Sans Neo 700",
+      "Spoqa Han Sans Neo 400",
+      "Spoqa Han Sans Neo 300"
+    ],
+    "screenshot": "_handoff/shots_20261230/before/home.desktop.jpg",
+    "url": "http://127.0.0.1:8766/",
+    "expected": "http://127.0.0.1:8766/",
+    "documents": [
+      [
+        200,
+        "http://127.0.0.1:8766/"
+      ]
+    ],
+    "httpErrors": [],
+    "browserErrors": [],
+    "requestFailures": []
+  },
+  {
+    "route": "/pro-controller/en/",
+    "device": "desktop",
+    "locale": "en-US",
+    "javascript": true,
+    "navigationUrl": "http://127.0.0.1:8766/pro-controller/en/",
+    "title": "DIVEROID pro-controller Guide",
+    "lang": "ko",
+    "viewport": [
+      1440,
+      900,
+      1440
+    ],
+    "images": 0,
+    "badImages": [],
+    "badAnchors": [],
+    "pageFont": "-apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+    "loadedFonts": [],
+    "screenshot": "_handoff/shots_20261230/before/pro-controller_en.desktop.jpg",
+    "url": "http://127.0.0.1:8766/pro-controller/en/",
+    "expected": "http://127.0.0.1:8766/pro-controller/en/",
+    "documents": [
+      [
+        200,
+        "http://127.0.0.1:8766/pro-controller/en/"
+      ]
+    ],
+    "httpErrors": [],
+    "browserErrors": [],
+    "requestFailures": []
+  },
+  {
+    "route": "/pro-controller/",
+    "device": "desktop",
+    "locale": "en-US",
+    "javascript": true,
+    "navigationUrl": "http://127.0.0.1:8766/pro-controller/kr/",
+    "title": "DIVEROID pro-controller Guide",
+    "lang": "ko",
+    "viewport": [
+      1440,
+      900,
+      1440
+    ],
+    "images": 0,
+    "badImages": [],
+    "badAnchors": [],
+    "pageFont": "-apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+    "loadedFonts": [],
+    "screenshot": "_handoff/shots_20261230/before/pro-controller.desktop.jpg",
+    "url": "http://127.0.0.1:8766/pro-controller/kr/",
+    "expected": "http://127.0.0.1:8766/pro-controller/kr/",
+    "documents": [
+      [
+        200,
+        "http://127.0.0.1:8766/pro-controller/"
+      ],
+      [
+        200,
+        "http://127.0.0.1:8766/pro-controller/kr/"
+      ]
+    ],
+    "httpErrors": [],
+    "browserErrors": [],
+    "requestFailures": []
+  },
+  {
+    "route": "/pro-controller/kr/",
+    "device": "desktop",
+    "locale": "en-US",
+    "javascript": true,
+    "navigationUrl": "http://127.0.0.1:8766/pro-controller/kr/",
+    "title": "DIVEROID pro-controller Guide",
+    "lang": "ko",
+    "viewport": [
+      1440,
+      900,
+      1440
+    ],
+    "images": 0,
+    "badImages": [],
+    "badAnchors": [],
+    "pageFont": "-apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+    "loadedFonts": [],
+    "screenshot": "_handoff/shots_20261230/before/pro-controller_kr.desktop.jpg",
+    "url": "http://127.0.0.1:8766/pro-controller/kr/",
+    "expected": "http://127.0.0.1:8766/pro-controller/kr/",
+    "documents": [
+      [
+        200,
+        "http://127.0.0.1:8766/pro-controller/kr/"
+      ]
+    ],
+    "httpErrors": [],
+    "browserErrors": [],
+    "requestFailures": []
+  },
+  {
+    "route": "/qr/",
+    "device": "desktop",
+    "locale": "en-US",
+    "javascript": true,
+    "navigationUrl": "https://guide.diveroid.com/유저가이드_KR_1차.html",
+    "title": "DIVEROID Universal Pro — 사용자 가이드",
+    "lang": "ko",
+    "viewport": [
+      1440,
+      900,
+      1440
+    ],
+    "images": 114,
+    "badImages": [],
+    "badAnchors": [],
+    "pageFont": "\"Spoqa Han Sans Neo\", \"Apple SD Gothic Neo\", \"Noto Sans KR\", \"Malgun Gothic\", sans-serif",
+    "loadedFonts": [
+      "Spoqa Han Sans Neo 700",
+      "Spoqa Han Sans Neo 500",
+      "Spoqa Han Sans Neo 400",
+      "Spoqa Han Sans Neo 300",
+      "Spoqa Han Sans Neo 100",
+      "Font Awesome 6 Free 900"
+    ],
+    "screenshot": "_handoff/shots_20261230/before/qr.desktop.jpg",
+    "url": "https://guide.diveroid.com/유저가이드_KR_1차.html",
+    "expected": "https://guide.diveroid.com/유저가이드_KR_1차.html",
+    "documents": [
+      [
+        200,
+        "http://127.0.0.1:8766/qr/"
+      ],
+      [
+        200,
+        "https://guide.diveroid.com/유저가이드_KR_1차.html"
+      ]
+    ],
+    "httpErrors": [],
+    "browserErrors": [],
+    "requestFailures": []
+  },
+  {
+    "route": "/smartphone-compatibility.html",
+    "device": "desktop",
+    "locale": "en-US",
+    "javascript": true,
+    "navigationUrl": "http://127.0.0.1:8766/smartphone-compatibility.html",
+    "title": "DIVEROID UNIVERSAL PRO — Smartphone Compatibility Chart",
+    "lang": "en",
+    "viewport": [
+      1440,
+      900,
+      1440
+    ],
+    "images": 0,
+    "badImages": [],
+    "badAnchors": [],
+    "pageFont": "\"Spoqa Han Sans Neo\", \"Apple SD Gothic Neo\", \"Noto Sans KR\", \"Malgun Gothic\", sans-serif",
+    "loadedFonts": [
+      "Spoqa Han Sans Neo 700",
+      "Spoqa Han Sans Neo 500",
+      "Spoqa Han Sans Neo 400"
+    ],
+    "screenshot": "_handoff/shots_20261230/before/smartphone-compatibility.desktop.jpg",
+    "tableToggle": [
+      false,
+      true,
+      false
+    ],
+    "url": "http://127.0.0.1:8766/smartphone-compatibility.html",
+    "expected": "http://127.0.0.1:8766/smartphone-compatibility.html",
+    "documents": [
+      [
+        200,
+        "http://127.0.0.1:8766/smartphone-compatibility.html"
+      ]
+    ],
+    "httpErrors": [],
+    "browserErrors": [],
+    "requestFailures": []
+  },
+  {
+    "route": "/universal-pro-2/en/",
+    "device": "desktop",
+    "locale": "en-US",
+    "javascript": true,
+    "navigationUrl": "http://127.0.0.1:8766/universal-pro-2/en/",
+    "title": "DIVEROID universal-pro-2 Guide",
+    "lang": "ko",
+    "viewport": [
+      1440,
+      900,
+      1440
+    ],
+    "images": 0,
+    "badImages": [],
+    "badAnchors": [],
+    "pageFont": "-apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+    "loadedFonts": [],
+    "screenshot": "_handoff/shots_20261230/before/universal-pro-2_en.desktop.jpg",
+    "url": "http://127.0.0.1:8766/universal-pro-2/en/",
+    "expected": "http://127.0.0.1:8766/universal-pro-2/en/",
+    "documents": [
+      [
+        200,
+        "http://127.0.0.1:8766/universal-pro-2/en/"
+      ]
+    ],
+    "httpErrors": [],
+    "browserErrors": [],
+    "requestFailures": []
+  },
+  {
+    "route": "/universal-pro-2/",
+    "device": "desktop",
+    "locale": "en-US",
+    "javascript": true,
+    "navigationUrl": "http://127.0.0.1:8766/universal-pro-2/kr/",
+    "title": "DIVEROID universal-pro-2 Guide",
+    "lang": "ko",
+    "viewport": [
+      1440,
+      900,
+      1440
+    ],
+    "images": 0,
+    "badImages": [],
+    "badAnchors": [],
+    "pageFont": "-apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+    "loadedFonts": [],
+    "screenshot": "_handoff/shots_20261230/before/universal-pro-2.desktop.jpg",
+    "url": "http://127.0.0.1:8766/universal-pro-2/kr/",
+    "expected": "http://127.0.0.1:8766/universal-pro-2/kr/",
+    "documents": [
+      [
+        200,
+        "http://127.0.0.1:8766/universal-pro-2/"
+      ],
+      [
+        200,
+        "http://127.0.0.1:8766/universal-pro-2/kr/"
+      ]
+    ],
+    "httpErrors": [],
+    "browserErrors": [],
+    "requestFailures": []
+  },
+  {
+    "route": "/universal-pro-2/kr/",
+    "device": "desktop",
+    "locale": "en-US",
+    "javascript": true,
+    "navigationUrl": "http://127.0.0.1:8766/universal-pro-2/kr/",
+    "title": "DIVEROID universal-pro-2 Guide",
+    "lang": "ko",
+    "viewport": [
+      1440,
+      900,
+      1440
+    ],
+    "images": 0,
+    "badImages": [],
+    "badAnchors": [],
+    "pageFont": "-apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+    "loadedFonts": [],
+    "screenshot": "_handoff/shots_20261230/before/universal-pro-2_kr.desktop.jpg",
+    "url": "http://127.0.0.1:8766/universal-pro-2/kr/",
+    "expected": "http://127.0.0.1:8766/universal-pro-2/kr/",
+    "documents": [
+      [
+        200,
+        "http://127.0.0.1:8766/universal-pro-2/kr/"
+      ]
+    ],
+    "httpErrors": [],
+    "browserErrors": [],
+    "requestFailures": []
+  },
+  {
+    "route": "/universal-pro-mini/en/",
+    "device": "desktop",
+    "locale": "en-US",
+    "javascript": true,
+    "navigationUrl": "http://127.0.0.1:8766/universal-pro-mini/en/",
+    "title": "DIVEROID universal-pro-mini Guide",
+    "lang": "ko",
+    "viewport": [
+      1440,
+      900,
+      1440
+    ],
+    "images": 0,
+    "badImages": [],
+    "badAnchors": [],
+    "pageFont": "-apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+    "loadedFonts": [],
+    "screenshot": "_handoff/shots_20261230/before/universal-pro-mini_en.desktop.jpg",
+    "url": "http://127.0.0.1:8766/universal-pro-mini/en/",
+    "expected": "http://127.0.0.1:8766/universal-pro-mini/en/",
+    "documents": [
+      [
+        200,
+        "http://127.0.0.1:8766/universal-pro-mini/en/"
+      ]
+    ],
+    "httpErrors": [],
+    "browserErrors": [],
+    "requestFailures": []
+  },
+  {
+    "route": "/universal-pro-mini/",
+    "device": "desktop",
+    "locale": "en-US",
+    "javascript": true,
+    "navigationUrl": "http://127.0.0.1:8766/universal-pro-mini/kr/",
+    "title": "DIVEROID universal-pro-mini Guide",
+    "lang": "ko",
+    "viewport": [
+      1440,
+      900,
+      1440
+    ],
+    "images": 0,
+    "badImages": [],
+    "badAnchors": [],
+    "pageFont": "-apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+    "loadedFonts": [],
+    "screenshot": "_handoff/shots_20261230/before/universal-pro-mini.desktop.jpg",
+    "url": "http://127.0.0.1:8766/universal-pro-mini/kr/",
+    "expected": "http://127.0.0.1:8766/universal-pro-mini/kr/",
+    "documents": [
+      [
+        200,
+        "http://127.0.0.1:8766/universal-pro-mini/"
+      ],
+      [
+        200,
+        "http://127.0.0.1:8766/universal-pro-mini/kr/"
+      ]
+    ],
+    "httpErrors": [],
+    "browserErrors": [],
+    "requestFailures": []
+  },
+  {
+    "route": "/universal-pro-mini/kr/",
+    "device": "desktop",
+    "locale": "en-US",
+    "javascript": true,
+    "navigationUrl": "http://127.0.0.1:8766/universal-pro-mini/kr/",
+    "title": "DIVEROID universal-pro-mini Guide",
+    "lang": "ko",
+    "viewport": [
+      1440,
+      900,
+      1440
+    ],
+    "images": 0,
+    "badImages": [],
+    "badAnchors": [],
+    "pageFont": "-apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+    "loadedFonts": [],
+    "screenshot": "_handoff/shots_20261230/before/universal-pro-mini_kr.desktop.jpg",
+    "url": "http://127.0.0.1:8766/universal-pro-mini/kr/",
+    "expected": "http://127.0.0.1:8766/universal-pro-mini/kr/",
+    "documents": [
+      [
+        200,
+        "http://127.0.0.1:8766/universal-pro-mini/kr/"
+      ]
+    ],
+    "httpErrors": [],
+    "browserErrors": [],
+    "requestFailures": []
+  },
+  {
+    "route": "/universal-pro/en/",
+    "device": "desktop",
+    "locale": "en-US",
+    "javascript": true,
+    "navigationUrl": "http://127.0.0.1:8766/universal-pro/en/",
+    "title": "DIVEROID Universal Pro — English Guide",
+    "lang": "en",
+    "viewport": [
+      1440,
+      900,
+      1440
+    ],
+    "images": 0,
+    "badImages": [],
+    "badAnchors": [],
+    "pageFont": "-apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+    "loadedFonts": [],
+    "screenshot": "_handoff/shots_20261230/before/universal-pro_en.desktop.jpg",
+    "url": "http://127.0.0.1:8766/universal-pro/en/",
+    "expected": "http://127.0.0.1:8766/universal-pro/en/",
+    "documents": [
+      [
+        200,
+        "http://127.0.0.1:8766/universal-pro/en/"
+      ]
+    ],
+    "httpErrors": [],
+    "browserErrors": [],
+    "requestFailures": []
+  },
+  {
+    "route": "/universal-pro/",
+    "device": "desktop",
+    "locale": "en-US",
+    "javascript": true,
+    "navigationUrl": "http://127.0.0.1:8766/유저가이드_KR_1차.html",
+    "title": "DIVEROID Universal Pro — 사용자 가이드",
+    "lang": "ko",
+    "viewport": [
+      1440,
+      900,
+      1440
+    ],
+    "images": 114,
+    "badImages": [],
+    "badAnchors": [],
+    "pageFont": "\"Spoqa Han Sans Neo\", \"Apple SD Gothic Neo\", \"Noto Sans KR\", \"Malgun Gothic\", sans-serif",
+    "loadedFonts": [
+      "Spoqa Han Sans Neo 700",
+      "Spoqa Han Sans Neo 500",
+      "Spoqa Han Sans Neo 400",
+      "Spoqa Han Sans Neo 300",
+      "Spoqa Han Sans Neo 100",
+      "Font Awesome 6 Free 900"
+    ],
+    "screenshot": "_handoff/shots_20261230/before/universal-pro.desktop.jpg",
+    "url": "http://127.0.0.1:8766/유저가이드_KR_1차.html",
+    "expected": "http://127.0.0.1:8766/유저가이드_KR_1차.html",
+    "documents": [
+      [
+        200,
+        "http://127.0.0.1:8766/universal-pro/"
+      ],
+      [
+        200,
+        "http://127.0.0.1:8766/유저가이드_KR_1차.html"
+      ]
+    ],
+    "httpErrors": [],
+    "browserErrors": [],
+    "requestFailures": []
+  },
+  {
+    "route": "/universal-pro/kr/",
+    "device": "desktop",
+    "locale": "en-US",
+    "javascript": true,
+    "navigationUrl": "http://127.0.0.1:8766/유저가이드_KR_1차.html",
+    "title": "DIVEROID Universal Pro — 사용자 가이드",
+    "lang": "ko",
+    "viewport": [
+      1440,
+      900,
+      1440
+    ],
+    "images": 114,
+    "badImages": [],
+    "badAnchors": [],
+    "pageFont": "\"Spoqa Han Sans Neo\", \"Apple SD Gothic Neo\", \"Noto Sans KR\", \"Malgun Gothic\", sans-serif",
+    "loadedFonts": [
+      "Spoqa Han Sans Neo 700",
+      "Spoqa Han Sans Neo 500",
+      "Spoqa Han Sans Neo 400",
+      "Spoqa Han Sans Neo 300",
+      "Spoqa Han Sans Neo 100",
+      "Font Awesome 6 Free 900"
+    ],
+    "screenshot": "_handoff/shots_20261230/before/universal-pro_kr.desktop.jpg",
+    "url": "http://127.0.0.1:8766/유저가이드_KR_1차.html",
+    "expected": "http://127.0.0.1:8766/유저가이드_KR_1차.html",
+    "documents": [
+      [
+        200,
+        "http://127.0.0.1:8766/universal-pro/kr/"
+      ],
+      [
+        200,
+        "http://127.0.0.1:8766/유저가이드_KR_1차.html"
+      ]
+    ],
+    "httpErrors": [],
+    "browserErrors": [],
+    "requestFailures": []
+  },
+  {
+    "route": "/watch-compatibility.html",
+    "device": "desktop",
+    "locale": "en-US",
+    "javascript": true,
+    "navigationUrl": "http://127.0.0.1:8766/watch-compatibility.html",
+    "title": "DIVEROID WATCHDIVE — Watch Compatibility Chart",
+    "lang": "en",
+    "viewport": [
+      1440,
+      900,
+      1440
+    ],
+    "images": 0,
+    "badImages": [],
+    "badAnchors": [],
+    "pageFont": "\"Spoqa Han Sans Neo\", \"Apple SD Gothic Neo\", \"Noto Sans KR\", \"Malgun Gothic\", sans-serif",
+    "loadedFonts": [
+      "Spoqa Han Sans Neo 700",
+      "Spoqa Han Sans Neo 500",
+      "Spoqa Han Sans Neo 400"
+    ],
+    "screenshot": "_handoff/shots_20261230/before/watch-compatibility.desktop.jpg",
+    "url": "http://127.0.0.1:8766/watch-compatibility.html",
+    "expected": "http://127.0.0.1:8766/watch-compatibility.html",
+    "documents": [
+      [
+        200,
+        "http://127.0.0.1:8766/watch-compatibility.html"
+      ]
+    ],
+    "httpErrors": [],
+    "browserErrors": [],
+    "requestFailures": []
+  },
+  {
+    "route": "/watch-dive/en/",
+    "device": "desktop",
+    "locale": "en-US",
+    "javascript": true,
+    "navigationUrl": "http://127.0.0.1:8766/watch-dive/en/",
+    "title": "Watch Dive User Guide | DIVEROID",
+    "lang": "en",
+    "viewport": [
+      1440,
+      900,
+      1440
+    ],
+    "images": 11,
+    "badImages": [],
+    "badAnchors": [],
+    "pageFont": "-apple-system, \"system-ui\", \"Apple SD Gothic Neo\", Pretendard, \"Segoe UI\", sans-serif",
+    "loadedFonts": [],
+    "screenshot": "_handoff/shots_20261230/before/watch-dive_en.desktop.jpg",
+    "firstNavTarget": "intro",
+    "url": "http://127.0.0.1:8766/watch-dive/en/#intro",
+    "expected": "http://127.0.0.1:8766/watch-dive/en/",
+    "documents": [
+      [
+        200,
+        "http://127.0.0.1:8766/watch-dive/en/"
+      ]
+    ],
+    "httpErrors": [],
+    "browserErrors": [],
+    "requestFailures": []
+  },
+  {
+    "route": "/watch-dive/",
+    "device": "desktop",
+    "locale": "en-US",
+    "javascript": true,
+    "navigationUrl": "http://127.0.0.1:8766/watch-dive/en/",
+    "title": "Watch Dive User Guide | DIVEROID",
+    "lang": "en",
+    "viewport": [
+      1440,
+      900,
+      1440
+    ],
+    "images": 11,
+    "badImages": [],
+    "badAnchors": [],
+    "pageFont": "-apple-system, \"system-ui\", \"Apple SD Gothic Neo\", Pretendard, \"Segoe UI\", sans-serif",
+    "loadedFonts": [],
+    "screenshot": "_handoff/shots_20261230/before/watch-dive.desktop.jpg",
+    "url": "http://127.0.0.1:8766/watch-dive/en/",
+    "expected": "http://127.0.0.1:8766/watch-dive/en/",
+    "documents": [
+      [
+        200,
+        "http://127.0.0.1:8766/watch-dive/"
+      ],
+      [
+        200,
+        "http://127.0.0.1:8766/watch-dive/en/"
+      ]
+    ],
+    "httpErrors": [],
+    "browserErrors": [],
+    "requestFailures": []
+  },
+  {
+    "route": "/watch-dive/kr/",
+    "device": "desktop",
+    "locale": "en-US",
+    "javascript": true,
+    "navigationUrl": "http://127.0.0.1:8766/watch-dive/kr/",
+    "title": "Watch Dive 사용자 가이드 | DIVEROID",
+    "lang": "ko",
+    "viewport": [
+      1440,
+      900,
+      1440
+    ],
+    "images": 11,
+    "badImages": [],
+    "badAnchors": [],
+    "pageFont": "-apple-system, \"system-ui\", \"Apple SD Gothic Neo\", Pretendard, \"Segoe UI\", sans-serif",
+    "loadedFonts": [],
+    "screenshot": "_handoff/shots_20261230/before/watch-dive_kr.desktop.jpg",
+    "firstNavTarget": "intro",
+    "url": "http://127.0.0.1:8766/watch-dive/kr/#intro",
+    "expected": "http://127.0.0.1:8766/watch-dive/kr/",
+    "documents": [
+      [
+        200,
+        "http://127.0.0.1:8766/watch-dive/kr/"
+      ]
+    ],
+    "httpErrors": [],
+    "browserErrors": [],
+    "requestFailures": []
+  },
+  {
+    "route": "/유저가이드_KR_1차.html",
+    "device": "desktop",
+    "locale": "en-US",
+    "javascript": true,
+    "navigationUrl": "http://127.0.0.1:8766/유저가이드_KR_1차.html",
+    "title": "DIVEROID Universal Pro — 사용자 가이드",
+    "lang": "ko",
+    "viewport": [
+      1440,
+      900,
+      1440
+    ],
+    "images": 114,
+    "badImages": [],
+    "badAnchors": [],
+    "pageFont": "\"Spoqa Han Sans Neo\", \"Apple SD Gothic Neo\", \"Noto Sans KR\", \"Malgun Gothic\", sans-serif",
+    "loadedFonts": [
+      "Spoqa Han Sans Neo 700",
+      "Spoqa Han Sans Neo 500",
+      "Spoqa Han Sans Neo 400",
+      "Spoqa Han Sans Neo 300",
+      "Spoqa Han Sans Neo 100",
+      "Font Awesome 6 Free 900"
+    ],
+    "screenshot": "_handoff/shots_20261230/before/유저가이드_KR_1차.desktop.jpg",
+    "languages": [
+      [
+        "kr",
+        "ltr",
+        "한국어"
+      ],
+      [
+        "en",
+        "ltr",
+        "English"
+      ],
+      [
+        "tw",
+        "ltr",
+        "繁體中文"
+      ],
+      [
+        "jp",
+        "ltr",
+        "日本語"
+      ],
+      [
+        "es",
+        "ltr",
+        "Español"
+      ],
+      [
+        "ar",
+        "rtl",
+        "العربية"
+      ],
+      [
+        "pt",
+        "ltr",
+        "Português"
+      ],
+      [
+        "it",
+        "ltr",
+        "Italiano"
+      ]
+    ],
+    "url": "http://127.0.0.1:8766/유저가이드_KR_1차.html",
+    "expected": "http://127.0.0.1:8766/유저가이드_KR_1차.html",
+    "documents": [
+      [
+        200,
+        "http://127.0.0.1:8766/유저가이드_KR_1차.html"
+      ]
+    ],
+    "httpErrors": [],
+    "browserErrors": [],
+    "requestFailures": []
+  },
+  {
+    "route": "/watch-dive/",
+    "device": "desktop",
+    "locale": "ko-KR",
+    "javascript": true,
+    "navigationUrl": "http://127.0.0.1:8766/watch-dive/kr/",
+    "title": "Watch Dive 사용자 가이드 | DIVEROID",
+    "lang": "ko",
+    "viewport": [
+      1440,
+      900,
+      1440
+    ],
+    "images": 11,
+    "badImages": [],
+    "badAnchors": [],
+    "pageFont": "-apple-system, \"system-ui\", \"Apple SD Gothic Neo\", Pretendard, \"Segoe UI\", sans-serif",
+    "loadedFonts": [],
+    "screenshot": "_handoff/shots_20261230/before/watch-dive_ko-browser.desktop.jpg",
+    "url": "http://127.0.0.1:8766/watch-dive/kr/",
+    "expected": "http://127.0.0.1:8766/watch-dive/kr/",
+    "documents": [
+      [
+        200,
+        "http://127.0.0.1:8766/watch-dive/"
+      ],
+      [
+        200,
+        "http://127.0.0.1:8766/watch-dive/kr/"
+      ]
+    ],
+    "httpErrors": [],
+    "browserErrors": [],
+    "requestFailures": []
+  },
+  {
+    "route": "/watch-dive/",
+    "device": "desktop",
+    "locale": "en-US",
+    "javascript": false,
+    "navigationUrl": "http://127.0.0.1:8766/watch-dive/",
+    "title": "Watch Dive User Guide | DIVEROID",
+    "lang": "en",
+    "viewport": [
+      1440,
+      900,
+      1440
+    ],
+    "images": 0,
+    "badImages": [],
+    "badAnchors": [],
+    "pageFont": "-apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+    "loadedFonts": [],
+    "screenshot": "_handoff/shots_20261230/before/watch-dive_no-js.desktop.jpg",
+    "url": "http://127.0.0.1:8766/watch-dive/",
+    "expected": "http://127.0.0.1:8766/watch-dive/",
+    "documents": [
+      [
+        200,
+        "http://127.0.0.1:8766/watch-dive/"
+      ]
+    ],
+    "httpErrors": [],
+    "browserErrors": [],
+    "requestFailures": []
+  },
+  {
+    "route": "/app3/kr/",
+    "device": "mobile",
+    "locale": "en-US",
+    "javascript": true,
+    "navigationUrl": "http://127.0.0.1:8766/app3/kr/",
+    "title": "DIVEROID App 3.0 사용자 가이드 | DIVEROID",
+    "lang": "ko",
+    "viewport": [
+      390,
+      844,
+      390
+    ],
+    "images": 47,
+    "badImages": [],
+    "badAnchors": [],
+    "pageFont": "-apple-system, \"system-ui\", \"Apple SD Gothic Neo\", Pretendard, \"Segoe UI\", sans-serif",
+    "loadedFonts": [],
+    "screenshot": "_handoff/shots_20261230/before/app3_kr.mobile.jpg",
+    "firstNavTarget": "intro",
+    "url": "http://127.0.0.1:8766/app3/kr/#intro",
+    "expected": "http://127.0.0.1:8766/app3/kr/",
+    "documents": [
+      [
+        200,
+        "http://127.0.0.1:8766/app3/kr/"
+      ]
+    ],
+    "httpErrors": [],
+    "browserErrors": [],
+    "requestFailures": []
+  },
+  {
+    "route": "/",
+    "device": "mobile",
+    "locale": "en-US",
+    "javascript": true,
+    "navigationUrl": "http://127.0.0.1:8766/",
+    "title": "DIVEROID User Guide",
+    "lang": "ko",
+    "viewport": [
+      390,
+      844,
+      390
+    ],
+    "images": 0,
+    "badImages": [],
+    "badAnchors": [],
+    "pageFont": "\"Spoqa Han Sans Neo\", \"Apple SD Gothic Neo\", \"Noto Sans KR\", \"Malgun Gothic\", sans-serif",
+    "loadedFonts": [
+      "Spoqa Han Sans Neo 700",
+      "Spoqa Han Sans Neo 400",
+      "Spoqa Han Sans Neo 300"
+    ],
+    "screenshot": "_handoff/shots_20261230/before/home.mobile.jpg",
+    "url": "http://127.0.0.1:8766/",
+    "expected": "http://127.0.0.1:8766/",
+    "documents": [
+      [
+        200,
+        "http://127.0.0.1:8766/"
+      ]
+    ],
+    "httpErrors": [],
+    "browserErrors": [],
+    "requestFailures": []
+  },
+  {
+    "route": "/pro-controller/en/",
+    "device": "mobile",
+    "locale": "en-US",
+    "javascript": true,
+    "navigationUrl": "http://127.0.0.1:8766/pro-controller/en/",
+    "title": "DIVEROID pro-controller Guide",
+    "lang": "ko",
+    "viewport": [
+      390,
+      844,
+      390
+    ],
+    "images": 0,
+    "badImages": [],
+    "badAnchors": [],
+    "pageFont": "-apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+    "loadedFonts": [],
+    "screenshot": "_handoff/shots_20261230/before/pro-controller_en.mobile.jpg",
+    "url": "http://127.0.0.1:8766/pro-controller/en/",
+    "expected": "http://127.0.0.1:8766/pro-controller/en/",
+    "documents": [
+      [
+        200,
+        "http://127.0.0.1:8766/pro-controller/en/"
+      ]
+    ],
+    "httpErrors": [],
+    "browserErrors": [],
+    "requestFailures": []
+  },
+  {
+    "route": "/pro-controller/",
+    "device": "mobile",
+    "locale": "en-US",
+    "javascript": true,
+    "navigationUrl": "http://127.0.0.1:8766/pro-controller/kr/",
+    "title": "DIVEROID pro-controller Guide",
+    "lang": "ko",
+    "viewport": [
+      390,
+      844,
+      390
+    ],
+    "images": 0,
+    "badImages": [],
+    "badAnchors": [],
+    "pageFont": "-apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+    "loadedFonts": [],
+    "screenshot": "_handoff/shots_20261230/before/pro-controller.mobile.jpg",
+    "url": "http://127.0.0.1:8766/pro-controller/kr/",
+    "expected": "http://127.0.0.1:8766/pro-controller/kr/",
+    "documents": [
+      [
+        200,
+        "http://127.0.0.1:8766/pro-controller/"
+      ],
+      [
+        200,
+        "http://127.0.0.1:8766/pro-controller/kr/"
+      ]
+    ],
+    "httpErrors": [],
+    "browserErrors": [],
+    "requestFailures": []
+  },
+  {
+    "route": "/pro-controller/kr/",
+    "device": "mobile",
+    "locale": "en-US",
+    "javascript": true,
+    "navigationUrl": "http://127.0.0.1:8766/pro-controller/kr/",
+    "title": "DIVEROID pro-controller Guide",
+    "lang": "ko",
+    "viewport": [
+      390,
+      844,
+      390
+    ],
+    "images": 0,
+    "badImages": [],
+    "badAnchors": [],
+    "pageFont": "-apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+    "loadedFonts": [],
+    "screenshot": "_handoff/shots_20261230/before/pro-controller_kr.mobile.jpg",
+    "url": "http://127.0.0.1:8766/pro-controller/kr/",
+    "expected": "http://127.0.0.1:8766/pro-controller/kr/",
+    "documents": [
+      [
+        200,
+        "http://127.0.0.1:8766/pro-controller/kr/"
+      ]
+    ],
+    "httpErrors": [],
+    "browserErrors": [],
+    "requestFailures": []
+  },
+  {
+    "route": "/qr/",
+    "device": "mobile",
+    "locale": "en-US",
+    "javascript": true,
+    "navigationUrl": "https://guide.diveroid.com/유저가이드_KR_1차.html",
+    "title": "DIVEROID Universal Pro — 사용자 가이드",
+    "lang": "ko",
+    "viewport": [
+      390,
+      844,
+      390
+    ],
+    "images": 114,
+    "badImages": [],
+    "badAnchors": [],
+    "pageFont": "\"Spoqa Han Sans Neo\", \"Apple SD Gothic Neo\", \"Noto Sans KR\", \"Malgun Gothic\", sans-serif",
+    "loadedFonts": [
+      "Spoqa Han Sans Neo 700",
+      "Spoqa Han Sans Neo 500",
+      "Spoqa Han Sans Neo 400",
+      "Spoqa Han Sans Neo 300",
+      "Spoqa Han Sans Neo 100",
+      "Font Awesome 6 Free 900"
+    ],
+    "screenshot": "_handoff/shots_20261230/before/qr.mobile.jpg",
+    "url": "https://guide.diveroid.com/유저가이드_KR_1차.html",
+    "expected": "https://guide.diveroid.com/유저가이드_KR_1차.html",
+    "documents": [
+      [
+        200,
+        "http://127.0.0.1:8766/qr/"
+      ],
+      [
+        200,
+        "https://guide.diveroid.com/유저가이드_KR_1차.html"
+      ]
+    ],
+    "httpErrors": [],
+    "browserErrors": [],
+    "requestFailures": []
+  },
+  {
+    "route": "/smartphone-compatibility.html",
+    "device": "mobile",
+    "locale": "en-US",
+    "javascript": true,
+    "navigationUrl": "http://127.0.0.1:8766/smartphone-compatibility.html",
+    "title": "DIVEROID UNIVERSAL PRO — Smartphone Compatibility Chart",
+    "lang": "en",
+    "viewport": [
+      390,
+      844,
+      390
+    ],
+    "images": 0,
+    "badImages": [],
+    "badAnchors": [],
+    "pageFont": "\"Spoqa Han Sans Neo\", \"Apple SD Gothic Neo\", \"Noto Sans KR\", \"Malgun Gothic\", sans-serif",
+    "loadedFonts": [
+      "Spoqa Han Sans Neo 700",
+      "Spoqa Han Sans Neo 500",
+      "Spoqa Han Sans Neo 400"
+    ],
+    "screenshot": "_handoff/shots_20261230/before/smartphone-compatibility.mobile.jpg",
+    "tableToggle": [
+      false,
+      true,
+      false
+    ],
+    "url": "http://127.0.0.1:8766/smartphone-compatibility.html",
+    "expected": "http://127.0.0.1:8766/smartphone-compatibility.html",
+    "documents": [
+      [
+        200,
+        "http://127.0.0.1:8766/smartphone-compatibility.html"
+      ]
+    ],
+    "httpErrors": [],
+    "browserErrors": [],
+    "requestFailures": []
+  },
+  {
+    "route": "/universal-pro-2/en/",
+    "device": "mobile",
+    "locale": "en-US",
+    "javascript": true,
+    "navigationUrl": "http://127.0.0.1:8766/universal-pro-2/en/",
+    "title": "DIVEROID universal-pro-2 Guide",
+    "lang": "ko",
+    "viewport": [
+      390,
+      844,
+      390
+    ],
+    "images": 0,
+    "badImages": [],
+    "badAnchors": [],
+    "pageFont": "-apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+    "loadedFonts": [],
+    "screenshot": "_handoff/shots_20261230/before/universal-pro-2_en.mobile.jpg",
+    "url": "http://127.0.0.1:8766/universal-pro-2/en/",
+    "expected": "http://127.0.0.1:8766/universal-pro-2/en/",
+    "documents": [
+      [
+        200,
+        "http://127.0.0.1:8766/universal-pro-2/en/"
+      ]
+    ],
+    "httpErrors": [],
+    "browserErrors": [],
+    "requestFailures": []
+  },
+  {
+    "route": "/universal-pro-2/",
+    "device": "mobile",
+    "locale": "en-US",
+    "javascript": true,
+    "navigationUrl": "http://127.0.0.1:8766/universal-pro-2/kr/",
+    "title": "DIVEROID universal-pro-2 Guide",
+    "lang": "ko",
+    "viewport": [
+      390,
+      844,
+      390
+    ],
+    "images": 0,
+    "badImages": [],
+    "badAnchors": [],
+    "pageFont": "-apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+    "loadedFonts": [],
+    "screenshot": "_handoff/shots_20261230/before/universal-pro-2.mobile.jpg",
+    "url": "http://127.0.0.1:8766/universal-pro-2/kr/",
+    "expected": "http://127.0.0.1:8766/universal-pro-2/kr/",
+    "documents": [
+      [
+        200,
+        "http://127.0.0.1:8766/universal-pro-2/"
+      ],
+      [
+        200,
+        "http://127.0.0.1:8766/universal-pro-2/kr/"
+      ]
+    ],
+    "httpErrors": [],
+    "browserErrors": [],
+    "requestFailures": []
+  },
+  {
+    "route": "/universal-pro-2/kr/",
+    "device": "mobile",
+    "locale": "en-US",
+    "javascript": true,
+    "navigationUrl": "http://127.0.0.1:8766/universal-pro-2/kr/",
+    "title": "DIVEROID universal-pro-2 Guide",
+    "lang": "ko",
+    "viewport": [
+      390,
+      844,
+      390
+    ],
+    "images": 0,
+    "badImages": [],
+    "badAnchors": [],
+    "pageFont": "-apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+    "loadedFonts": [],
+    "screenshot": "_handoff/shots_20261230/before/universal-pro-2_kr.mobile.jpg",
+    "url": "http://127.0.0.1:8766/universal-pro-2/kr/",
+    "expected": "http://127.0.0.1:8766/universal-pro-2/kr/",
+    "documents": [
+      [
+        200,
+        "http://127.0.0.1:8766/universal-pro-2/kr/"
+      ]
+    ],
+    "httpErrors": [],
+    "browserErrors": [],
+    "requestFailures": []
+  },
+  {
+    "route": "/universal-pro-mini/en/",
+    "device": "mobile",
+    "locale": "en-US",
+    "javascript": true,
+    "navigationUrl": "http://127.0.0.1:8766/universal-pro-mini/en/",
+    "title": "DIVEROID universal-pro-mini Guide",
+    "lang": "ko",
+    "viewport": [
+      390,
+      844,
+      390
+    ],
+    "images": 0,
+    "badImages": [],
+    "badAnchors": [],
+    "pageFont": "-apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+    "loadedFonts": [],
+    "screenshot": "_handoff/shots_20261230/before/universal-pro-mini_en.mobile.jpg",
+    "url": "http://127.0.0.1:8766/universal-pro-mini/en/",
+    "expected": "http://127.0.0.1:8766/universal-pro-mini/en/",
+    "documents": [
+      [
+        200,
+        "http://127.0.0.1:8766/universal-pro-mini/en/"
+      ]
+    ],
+    "httpErrors": [],
+    "browserErrors": [],
+    "requestFailures": []
+  },
+  {
+    "route": "/universal-pro-mini/",
+    "device": "mobile",
+    "locale": "en-US",
+    "javascript": true,
+    "navigationUrl": "http://127.0.0.1:8766/universal-pro-mini/kr/",
+    "title": "DIVEROID universal-pro-mini Guide",
+    "lang": "ko",
+    "viewport": [
+      390,
+      844,
+      390
+    ],
+    "images": 0,
+    "badImages": [],
+    "badAnchors": [],
+    "pageFont": "-apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+    "loadedFonts": [],
+    "screenshot": "_handoff/shots_20261230/before/universal-pro-mini.mobile.jpg",
+    "url": "http://127.0.0.1:8766/universal-pro-mini/kr/",
+    "expected": "http://127.0.0.1:8766/universal-pro-mini/kr/",
+    "documents": [
+      [
+        200,
+        "http://127.0.0.1:8766/universal-pro-mini/"
+      ],
+      [
+        200,
+        "http://127.0.0.1:8766/universal-pro-mini/kr/"
+      ]
+    ],
+    "httpErrors": [],
+    "browserErrors": [],
+    "requestFailures": []
+  },
+  {
+    "route": "/universal-pro-mini/kr/",
+    "device": "mobile",
+    "locale": "en-US",
+    "javascript": true,
+    "navigationUrl": "http://127.0.0.1:8766/universal-pro-mini/kr/",
+    "title": "DIVEROID universal-pro-mini Guide",
+    "lang": "ko",
+    "viewport": [
+      390,
+      844,
+      390
+    ],
+    "images": 0,
+    "badImages": [],
+    "badAnchors": [],
+    "pageFont": "-apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+    "loadedFonts": [],
+    "screenshot": "_handoff/shots_20261230/before/universal-pro-mini_kr.mobile.jpg",
+    "url": "http://127.0.0.1:8766/universal-pro-mini/kr/",
+    "expected": "http://127.0.0.1:8766/universal-pro-mini/kr/",
+    "documents": [
+      [
+        200,
+        "http://127.0.0.1:8766/universal-pro-mini/kr/"
+      ]
+    ],
+    "httpErrors": [],
+    "browserErrors": [],
+    "requestFailures": []
+  },
+  {
+    "route": "/universal-pro/en/",
+    "device": "mobile",
+    "locale": "en-US",
+    "javascript": true,
+    "navigationUrl": "http://127.0.0.1:8766/universal-pro/en/",
+    "title": "DIVEROID Universal Pro — English Guide",
+    "lang": "en",
+    "viewport": [
+      390,
+      844,
+      390
+    ],
+    "images": 0,
+    "badImages": [],
+    "badAnchors": [],
+    "pageFont": "-apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+    "loadedFonts": [],
+    "screenshot": "_handoff/shots_20261230/before/universal-pro_en.mobile.jpg",
+    "url": "http://127.0.0.1:8766/universal-pro/en/",
+    "expected": "http://127.0.0.1:8766/universal-pro/en/",
+    "documents": [
+      [
+        200,
+        "http://127.0.0.1:8766/universal-pro/en/"
+      ]
+    ],
+    "httpErrors": [],
+    "browserErrors": [],
+    "requestFailures": []
+  },
+  {
+    "route": "/universal-pro/",
+    "device": "mobile",
+    "locale": "en-US",
+    "javascript": true,
+    "navigationUrl": "http://127.0.0.1:8766/유저가이드_KR_1차.html",
+    "title": "DIVEROID Universal Pro — 사용자 가이드",
+    "lang": "ko",
+    "viewport": [
+      390,
+      844,
+      390
+    ],
+    "images": 114,
+    "badImages": [],
+    "badAnchors": [],
+    "pageFont": "\"Spoqa Han Sans Neo\", \"Apple SD Gothic Neo\", \"Noto Sans KR\", \"Malgun Gothic\", sans-serif",
+    "loadedFonts": [
+      "Spoqa Han Sans Neo 700",
+      "Spoqa Han Sans Neo 500",
+      "Spoqa Han Sans Neo 400",
+      "Spoqa Han Sans Neo 300",
+      "Spoqa Han Sans Neo 100",
+      "Font Awesome 6 Free 900"
+    ],
+    "screenshot": "_handoff/shots_20261230/before/universal-pro.mobile.jpg",
+    "url": "http://127.0.0.1:8766/유저가이드_KR_1차.html",
+    "expected": "http://127.0.0.1:8766/유저가이드_KR_1차.html",
+    "documents": [
+      [
+        200,
+        "http://127.0.0.1:8766/universal-pro/"
+      ],
+      [
+        200,
+        "http://127.0.0.1:8766/유저가이드_KR_1차.html"
+      ]
+    ],
+    "httpErrors": [],
+    "browserErrors": [],
+    "requestFailures": []
+  },
+  {
+    "route": "/universal-pro/kr/",
+    "device": "mobile",
+    "locale": "en-US",
+    "javascript": true,
+    "navigationUrl": "http://127.0.0.1:8766/유저가이드_KR_1차.html",
+    "title": "DIVEROID Universal Pro — 사용자 가이드",
+    "lang": "ko",
+    "viewport": [
+      390,
+      844,
+      390
+    ],
+    "images": 114,
+    "badImages": [],
+    "badAnchors": [],
+    "pageFont": "\"Spoqa Han Sans Neo\", \"Apple SD Gothic Neo\", \"Noto Sans KR\", \"Malgun Gothic\", sans-serif",
+    "loadedFonts": [
+      "Spoqa Han Sans Neo 700",
+      "Spoqa Han Sans Neo 500",
+      "Spoqa Han Sans Neo 400",
+      "Spoqa Han Sans Neo 300",
+      "Spoqa Han Sans Neo 100",
+      "Font Awesome 6 Free 900"
+    ],
+    "screenshot": "_handoff/shots_20261230/before/universal-pro_kr.mobile.jpg",
+    "url": "http://127.0.0.1:8766/유저가이드_KR_1차.html",
+    "expected": "http://127.0.0.1:8766/유저가이드_KR_1차.html",
+    "documents": [
+      [
+        200,
+        "http://127.0.0.1:8766/universal-pro/kr/"
+      ],
+      [
+        200,
+        "http://127.0.0.1:8766/유저가이드_KR_1차.html"
+      ]
+    ],
+    "httpErrors": [],
+    "browserErrors": [],
+    "requestFailures": []
+  },
+  {
+    "route": "/watch-compatibility.html",
+    "device": "mobile",
+    "locale": "en-US",
+    "javascript": true,
+    "navigationUrl": "http://127.0.0.1:8766/watch-compatibility.html",
+    "title": "DIVEROID WATCHDIVE — Watch Compatibility Chart",
+    "lang": "en",
+    "viewport": [
+      604,
+      1308,
+      604
+    ],
+    "images": 0,
+    "badImages": [],
+    "badAnchors": [],
+    "pageFont": "\"Spoqa Han Sans Neo\", \"Apple SD Gothic Neo\", \"Noto Sans KR\", \"Malgun Gothic\", sans-serif",
+    "loadedFonts": [
+      "Spoqa Han Sans Neo 700",
+      "Spoqa Han Sans Neo 500",
+      "Spoqa Han Sans Neo 400"
+    ],
+    "screenshot": "_handoff/shots_20261230/before/watch-compatibility.mobile.jpg",
+    "url": "http://127.0.0.1:8766/watch-compatibility.html",
+    "expected": "http://127.0.0.1:8766/watch-compatibility.html",
+    "documents": [
+      [
+        200,
+        "http://127.0.0.1:8766/watch-compatibility.html"
+      ]
+    ],
+    "httpErrors": [],
+    "browserErrors": [],
+    "requestFailures": []
+  },
+  {
+    "route": "/watch-dive/en/",
+    "device": "mobile",
+    "locale": "en-US",
+    "javascript": true,
+    "navigationUrl": "http://127.0.0.1:8766/watch-dive/en/",
+    "title": "Watch Dive User Guide | DIVEROID",
+    "lang": "en",
+    "viewport": [
+      390,
+      844,
+      390
+    ],
+    "images": 11,
+    "badImages": [],
+    "badAnchors": [],
+    "pageFont": "-apple-system, \"system-ui\", \"Apple SD Gothic Neo\", Pretendard, \"Segoe UI\", sans-serif",
+    "loadedFonts": [],
+    "screenshot": "_handoff/shots_20261230/before/watch-dive_en.mobile.jpg",
+    "firstNavTarget": "intro",
+    "url": "http://127.0.0.1:8766/watch-dive/en/#intro",
+    "expected": "http://127.0.0.1:8766/watch-dive/en/",
+    "documents": [
+      [
+        200,
+        "http://127.0.0.1:8766/watch-dive/en/"
+      ]
+    ],
+    "httpErrors": [],
+    "browserErrors": [],
+    "requestFailures": []
+  },
+  {
+    "route": "/watch-dive/",
+    "device": "mobile",
+    "locale": "en-US",
+    "javascript": true,
+    "navigationUrl": "http://127.0.0.1:8766/watch-dive/en/",
+    "title": "Watch Dive User Guide | DIVEROID",
+    "lang": "en",
+    "viewport": [
+      390,
+      844,
+      390
+    ],
+    "images": 11,
+    "badImages": [],
+    "badAnchors": [],
+    "pageFont": "-apple-system, \"system-ui\", \"Apple SD Gothic Neo\", Pretendard, \"Segoe UI\", sans-serif",
+    "loadedFonts": [],
+    "screenshot": "_handoff/shots_20261230/before/watch-dive.mobile.jpg",
+    "url": "http://127.0.0.1:8766/watch-dive/en/",
+    "expected": "http://127.0.0.1:8766/watch-dive/en/",
+    "documents": [
+      [
+        200,
+        "http://127.0.0.1:8766/watch-dive/"
+      ],
+      [
+        200,
+        "http://127.0.0.1:8766/watch-dive/en/"
+      ]
+    ],
+    "httpErrors": [],
+    "browserErrors": [],
+    "requestFailures": []
+  },
+  {
+    "route": "/watch-dive/kr/",
+    "device": "mobile",
+    "locale": "en-US",
+    "javascript": true,
+    "navigationUrl": "http://127.0.0.1:8766/watch-dive/kr/",
+    "title": "Watch Dive 사용자 가이드 | DIVEROID",
+    "lang": "ko",
+    "viewport": [
+      390,
+      844,
+      390
+    ],
+    "images": 11,
+    "badImages": [],
+    "badAnchors": [],
+    "pageFont": "-apple-system, \"system-ui\", \"Apple SD Gothic Neo\", Pretendard, \"Segoe UI\", sans-serif",
+    "loadedFonts": [],
+    "screenshot": "_handoff/shots_20261230/before/watch-dive_kr.mobile.jpg",
+    "firstNavTarget": "intro",
+    "url": "http://127.0.0.1:8766/watch-dive/kr/#intro",
+    "expected": "http://127.0.0.1:8766/watch-dive/kr/",
+    "documents": [
+      [
+        200,
+        "http://127.0.0.1:8766/watch-dive/kr/"
+      ]
+    ],
+    "httpErrors": [],
+    "browserErrors": [],
+    "requestFailures": []
+  },
+  {
+    "route": "/유저가이드_KR_1차.html",
+    "device": "mobile",
+    "locale": "en-US",
+    "javascript": true,
+    "navigationUrl": "http://127.0.0.1:8766/유저가이드_KR_1차.html",
+    "title": "DIVEROID Universal Pro — 사용자 가이드",
+    "lang": "ko",
+    "viewport": [
+      390,
+      844,
+      390
+    ],
+    "images": 114,
+    "badImages": [],
+    "badAnchors": [],
+    "pageFont": "\"Spoqa Han Sans Neo\", \"Apple SD Gothic Neo\", \"Noto Sans KR\", \"Malgun Gothic\", sans-serif",
+    "loadedFonts": [
+      "Spoqa Han Sans Neo 700",
+      "Spoqa Han Sans Neo 500",
+      "Spoqa Han Sans Neo 400",
+      "Spoqa Han Sans Neo 300",
+      "Spoqa Han Sans Neo 100",
+      "Font Awesome 6 Free 900"
+    ],
+    "screenshot": "_handoff/shots_20261230/before/유저가이드_KR_1차.mobile.jpg",
+    "languages": [
+      [
+        "kr",
+        "ltr",
+        "한국어"
+      ],
+      [
+        "en",
+        "ltr",
+        "English"
+      ],
+      [
+        "tw",
+        "ltr",
+        "繁體中文"
+      ],
+      [
+        "jp",
+        "ltr",
+        "日本語"
+      ],
+      [
+        "es",
+        "ltr",
+        "Español"
+      ],
+      [
+        "ar",
+        "rtl",
+        "العربية"
+      ],
+      [
+        "pt",
+        "ltr",
+        "Português"
+      ],
+      [
+        "it",
+        "ltr",
+        "Italiano"
+      ]
+    ],
+    "url": "http://127.0.0.1:8766/유저가이드_KR_1차.html",
+    "expected": "http://127.0.0.1:8766/유저가이드_KR_1차.html",
+    "documents": [
+      [
+        200,
+        "http://127.0.0.1:8766/유저가이드_KR_1차.html"
+      ]
+    ],
+    "httpErrors": [],
+    "browserErrors": [],
+    "requestFailures": []
+  },
+  {
+    "route": "/watch-dive/",
+    "device": "mobile",
+    "locale": "ko-KR",
+    "javascript": true,
+    "navigationUrl": "http://127.0.0.1:8766/watch-dive/kr/",
+    "title": "Watch Dive 사용자 가이드 | DIVEROID",
+    "lang": "ko",
+    "viewport": [
+      390,
+      844,
+      390
+    ],
+    "images": 11,
+    "badImages": [],
+    "badAnchors": [],
+    "pageFont": "-apple-system, \"system-ui\", \"Apple SD Gothic Neo\", Pretendard, \"Segoe UI\", sans-serif",
+    "loadedFonts": [],
+    "screenshot": "_handoff/shots_20261230/before/watch-dive_ko-browser.mobile.jpg",
+    "url": "http://127.0.0.1:8766/watch-dive/kr/",
+    "expected": "http://127.0.0.1:8766/watch-dive/kr/",
+    "documents": [
+      [
+        200,
+        "http://127.0.0.1:8766/watch-dive/"
+      ],
+      [
+        200,
+        "http://127.0.0.1:8766/watch-dive/kr/"
+      ]
+    ],
+    "httpErrors": [],
+    "browserErrors": [],
+    "requestFailures": []
+  },
+  {
+    "route": "/watch-dive/",
+    "device": "mobile",
+    "locale": "en-US",
+    "javascript": false,
+    "navigationUrl": "http://127.0.0.1:8766/watch-dive/",
+    "title": "Watch Dive User Guide | DIVEROID",
+    "lang": "en",
+    "viewport": [
+      390,
+      844,
+      390
+    ],
+    "images": 0,
+    "badImages": [],
+    "badAnchors": [],
+    "pageFont": "-apple-system, \"system-ui\", \"Segoe UI\", sans-serif",
+    "loadedFonts": [],
+    "screenshot": "_handoff/shots_20261230/before/watch-dive_no-js.mobile.jpg",
+    "url": "http://127.0.0.1:8766/watch-dive/",
+    "expected": "http://127.0.0.1:8766/watch-dive/",
+    "documents": [
+      [
+        200,
+        "http://127.0.0.1:8766/watch-dive/"
+      ]
+    ],
+    "httpErrors": [],
+    "browserErrors": [],
+    "requestFailures": []
+  }
+]

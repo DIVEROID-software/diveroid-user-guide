@@ -1,0 +1,84 @@
+Baseline source including protected text. Pattern: Watch[[:space:]]+Dive|WATCHDIVE|Watchdive|[Pp]ro Controller|Universal Pro (&(amp;)?|\+) Mini|>(universal-pro-(2|mini)|pro-controller)<
+docs/watch-compatibility.html:8:    <title>DIVEROID WATCHDIVE — Watch Compatibility Chart</title>
+docs/watch-compatibility.html:278:        <h1>WATCHDIVE — Watch Compatibility Chart</h1>
+docs/watch-compatibility.html:401:        DIVEROID WATCHDIVE &nbsp;|&nbsp; Watch Compatibility Reference<br />
+docs/유저가이드_KR_1차.html:3455:              alt="Universal Pro & Mini 다이빙 촬영 화면"
+docs/유저가이드_KR_1차.html:3459:              Universal Pro &amp; Mini 모드 (Mini 사용) — 수심·기체 정보 포함
+docs/index.html:154:        <div class="card-title">Universal Pro & Mini</div>
+docs/index.html:167:          <div class="card-title">Watch Dive</div>
+docs/index.html:180:        <div class="card-title">Pro Controller</div>
+docs/pro-controller/en/index.html:18:  <h1>pro-controller</h1>
+docs/universal-pro-2/en/index.html:18:  <h1>universal-pro-2</h1>
+docs/pro-controller/kr/index.html:18:  <h1>pro-controller</h1>
+docs/universal-pro-2/kr/index.html:18:  <h1>universal-pro-2</h1>
+docs/watch-dive/index.html:6:    <title>Watch Dive User Guide | DIVEROID</title>
+docs/watch-dive/index.html:59:    <h1>Watch Dive User Guide</h1>
+docs/watch-dive/en/index.html:6:    <title>Watch Dive User Guide | DIVEROID</title>
+docs/watch-dive/en/index.html:439:        <div class="t">Watch Dive</div>
+docs/watch-dive/en/index.html:443:        <a href="#intro"><span class="num">01</span>What is Watch Dive?</a>
+docs/watch-dive/en/index.html:461:        <h1>Watch Dive</h1>
+docs/watch-dive/en/index.html:470:        <h3>What is Watch Dive?</h3>
+docs/watch-dive/en/index.html:472:          <b>Watch Dive</b> is a <b>waterproof housing plus a dedicated app</b>
+docs/watch-dive/en/index.html:487:          <img src="../assets/product.jpg" alt="Watch Dive housing" />
+docs/watch-dive/en/index.html:489:            Watch Dive housing — body · wrist strap · latch
+docs/watch-dive/en/index.html:495:            Watch Dive is an aid to diving. It
+docs/watch-dive/en/index.html:511:          There are two ways to use Watch Dive. Check which one applies to your
+docs/watch-dive/en/index.html:535:            <td>Watch Dive housing + app</td>
+docs/watch-dive/en/index.html:562:          <img src="../assets/on_fins.jpg" alt="Watch Dive housing" />
+docs/watch-dive/en/index.html:563:          <figcaption>Watch Dive housing (White)</figcaption>
+docs/watch-dive/en/index.html:567:          <li>Watch Dive housing (battery already fitted inside)</li>
+docs/watch-dive/en/index.html:722:          Watch Dive can <b>watch its own internal pressure</b> to confirm that
+docs/watch-dive/en/index.html:882:          Watch Dive has no camera of its own. What it does instead is match
+docs/watch-dive/en/index.html:894:          Watch Dive signals risky situations on screen and audibly while you
+docs/watch-dive/en/index.html:979:            The guidance Watch Dive gives is for reference; your own judgment
+docs/watch-dive/en/index.html:1085:            Yes. Watch Dive supports both scuba diving and freediving.
+docs/watch-dive/en/index.html:1149:          <div class="q">Can I shoot underwater with Watch Dive?</div>
+docs/watch-dive/en/index.html:1151:            Watch Dive is a dive computer and logbook — it has no camera. It
+docs/universal-pro-mini/en/index.html:18:  <h1>universal-pro-mini</h1>
+docs/app3/kr/index.html:543:            <b>Universal Pro + Mini</b>를 함께 쓰면 수심·수온을 감지해
+docs/translations.js:83:    "b.81": "Universal Pro & Mini 모드 (Mini 사용) — 수심·기체 정보 포함",
+docs/translations.js:409:    "b.81": "Universal Pro & Mini mode (using Mini) — includes depth and gas information",
+docs/translations.js:741:    "b.81": "Universal Pro & Mini 模式（使用 Mini）— 包含深度・氣體資訊",
+docs/translations.js:1064:    "b.81": "Universal Pro & Miniモード (Mini使用) — 水深・気体情報を含む",
+docs/translations.js:1393:    "b.81": "Modo Universal Pro & Mini (con Mini) — incluye información de profundidad · gas",
+docs/translations.js:1729:    "b.81": "وضع Universal Pro & Mini (باستخدام Mini) — يشمل معلومات العمق · الغاز",
+docs/translations.js:2058:    "b.81": "Modo Universal Pro & Mini (com a Mini) — inclui informações de profundidade · gás",
+docs/translations.js:2394:    "b.81": "Modalità Universal Pro & Mini (con uso del Mini) — con informazioni su profondità · gas",
+docs/watch-dive/kr/index.html:6:    <title>Watch Dive 사용자 가이드 | DIVEROID</title>
+docs/watch-dive/kr/index.html:439:        <div class="t">Watch Dive</div>
+docs/watch-dive/kr/index.html:443:        <a href="#intro"><span class="num">01</span>Watch Dive란?</a>
+docs/watch-dive/kr/index.html:461:        <h1>Watch Dive</h1>
+docs/watch-dive/kr/index.html:468:        <h3>Watch Dive란?</h3>
+docs/watch-dive/kr/index.html:470:          <b>Watch Dive</b>는 이미 가지고 계신
+docs/watch-dive/kr/index.html:483:          <img src="../assets/product.jpg" alt="Watch Dive 제품컷" />
+docs/watch-dive/kr/index.html:485:            Watch Dive 하우징 — 본체 · 손목 스트랩 · 잠금장치
+docs/watch-dive/kr/index.html:491:            Watch Dive는 다이빙을 보조하는 도구이며,
+docs/watch-dive/kr/index.html:503:          Watch Dive는 두 가지 방식으로 사용합니다. 내 워치가 어디에 해당하는지
+docs/watch-dive/kr/index.html:527:            <td>Watch Dive 하우징 + 앱</td>
+docs/watch-dive/kr/index.html:552:          <img src="../assets/on_fins.jpg" alt="Watch Dive 구성" />
+docs/watch-dive/kr/index.html:553:          <figcaption>Watch Dive 하우징 (화이트)</figcaption>
+docs/watch-dive/kr/index.html:557:          <li>Watch Dive 하우징 본체 (배터리 내장)</li>
+docs/watch-dive/kr/index.html:700:          Watch Dive는 <b>하우징 내부의 압력 변화를 스스로 감지해</b> 밀폐가 잘
+docs/watch-dive/kr/index.html:844:          Watch Dive 자체에는 카메라가 없습니다. 대신 GoPro · Canon 등 별도
+docs/watch-dive/kr/index.html:856:          Watch Dive는 다이빙 중 위험 상황을 화면과 소리로 알려줍니다. 아래는
+docs/watch-dive/kr/index.html:914:            Watch Dive의 안내는 참고용이며, 다이버 본인의 판단과 안전 교육이
+docs/watch-dive/kr/index.html:1009:            네, Watch Dive는 스쿠버 다이빙과 프리다이빙을 모두 지원합니다.
+docs/watch-dive/kr/index.html:1069:          <div class="q">Watch Dive로 수중 촬영도 되나요?</div>
+docs/watch-dive/kr/index.html:1071:            Watch Dive는 다이빙 컴퓨터와 로그북 제품이며, 카메라는 없습니다.
+docs/universal-pro-mini/kr/index.html:18:  <h1>universal-pro-mini</h1>
+
+After: editable customer copy only
+rg exit=1 (1 = no matches)
+
+After: protected copy and translation data
+docs/app3/kr/index.html:545:            <b>Universal Pro + Mini</b>를 함께 쓰면 수심·수온을 감지해
+docs/translations.js:83:    "b.81": "Universal Pro & Mini 모드 (Mini 사용) — 수심·기체 정보 포함",
+docs/translations.js:409:    "b.81": "Universal Pro & Mini mode (using Mini) — includes depth and gas information",
+docs/translations.js:741:    "b.81": "Universal Pro & Mini 模式（使用 Mini）— 包含深度・氣體資訊",
+docs/translations.js:1064:    "b.81": "Universal Pro & Miniモード (Mini使用) — 水深・気体情報を含む",
+docs/translations.js:1393:    "b.81": "Modo Universal Pro & Mini (con Mini) — incluye información de profundidad · gas",
+docs/translations.js:1729:    "b.81": "وضع Universal Pro & Mini (باستخدام Mini) — يشمل معلومات العمق · الغاز",
+docs/translations.js:2058:    "b.81": "Modo Universal Pro & Mini (com a Mini) — inclui informações de profundidade · gás",
+docs/translations.js:2394:    "b.81": "Modalità Universal Pro & Mini (con uso del Mini) — con informazioni su profondità · gas",
+docs/유저가이드_KR_1차.html:3455:              alt="Universal Pro & Mini 다이빙 촬영 화면"
+docs/유저가이드_KR_1차.html:3459:              Universal Pro &amp; Mini 모드 (Mini 사용) — 수심·기체 정보 포함

@@ -1,0 +1,27 @@
+docs/app3/kr/index.html: parse-before=0 parse-after=0 existing-resource-missing=[] new-resource-missing=[]
+docs/index.html: parse-before=0 parse-after=0 existing-resource-missing=[] new-resource-missing=[]
+docs/pro-controller/en/index.html: parse-before=0 parse-after=0 existing-resource-missing=[] new-resource-missing=[]
+docs/pro-controller/index.html: parse-before=0 parse-after=0 existing-resource-missing=[] new-resource-missing=[]
+docs/pro-controller/kr/index.html: parse-before=0 parse-after=0 existing-resource-missing=[] new-resource-missing=[]
+docs/qr/index.html: parse-before=0 parse-after=0 existing-resource-missing=[] new-resource-missing=[]
+docs/smartphone-compatibility.html: parse-before=0 parse-after=0 existing-resource-missing=[] new-resource-missing=[]
+docs/universal-pro-2/en/index.html: parse-before=0 parse-after=0 existing-resource-missing=[] new-resource-missing=[]
+docs/universal-pro-2/index.html: parse-before=0 parse-after=0 existing-resource-missing=[] new-resource-missing=[]
+docs/universal-pro-2/kr/index.html: parse-before=0 parse-after=0 existing-resource-missing=[] new-resource-missing=[]
+docs/universal-pro-mini/en/index.html: parse-before=0 parse-after=0 existing-resource-missing=[] new-resource-missing=[]
+docs/universal-pro-mini/index.html: parse-before=0 parse-after=0 existing-resource-missing=[] new-resource-missing=[]
+docs/universal-pro-mini/kr/index.html: parse-before=0 parse-after=0 existing-resource-missing=[] new-resource-missing=[]
+docs/universal-pro/en/index.html: parse-before=0 parse-after=0 existing-resource-missing=[] new-resource-missing=[]
+docs/universal-pro/index.html: parse-before=0 parse-after=0 existing-resource-missing=[] new-resource-missing=[]
+docs/universal-pro/kr/index.html: parse-before=0 parse-after=0 existing-resource-missing=[] new-resource-missing=[]
+docs/watch-compatibility.html: parse-before=0 parse-after=0 existing-resource-missing=[] new-resource-missing=[]
+docs/watch-dive/en/index.html: parse-before=0 parse-after=0 existing-resource-missing=[] new-resource-missing=[]
+docs/watch-dive/index.html: parse-before=0 parse-after=0 existing-resource-missing=[] new-resource-missing=[]
+docs/watch-dive/kr/index.html: parse-before=0 parse-after=0 existing-resource-missing=[] new-resource-missing=[]
+docs/유저가이드_KR_1차.html: parse-before=0 parse-after=0 existing-resource-missing=[] new-resource-missing=[]
+App3 main and script byte equality: True
+Baseline non-HTML and non-Markdown files: 237, changed: []
+Protected KR guide byte equality: True; SHA-256 f1355fb62e92e70d3f2919e9722563a7eed8631027111717d096960e0aee153d
+External link targets (GET):
+  200 https://watchdive.diveroid.com -> https://watchdive.diveroid.com/scuba
+  200 https://www.diveroid.com -> https://www.diveroid.com

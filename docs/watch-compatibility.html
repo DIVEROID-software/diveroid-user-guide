@@ -2,280 +2,16 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/spoqa/spoqa-han-sans@latest/css/SpoqaHanSansNeo.css" />
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>DIVEROID WATCHDIVE — Watch Compatibility Chart</title>
-    <style>
-      * {
-        box-sizing: border-box;
-        margin: 0;
-        padding: 0;
-      }
-      body {
-        font-family: "Spoqa Han Sans Neo", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
-        font-size: 14px;
-        color: #1a1a1a;
-        background: #f4f6f9;
-        line-height: 1.7;
-      }
-
-      header {
-        background: #0f0c26;
-        color: #fff;
-        padding: 32px 40px;
-        display: flex;
-        align-items: center;
-        gap: 20px;
-      }
-      header .logo-text {
-        font-size: 11px;
-        letter-spacing: 4px;
-        color: #36a9e1;
-        font-weight: 700;
-        text-transform: uppercase;
-        margin-bottom: 4px;
-      }
-      header h1 {
-        font-size: 22px;
-        font-weight: 700;
-        letter-spacing: 1px;
-      }
-      header p {
-        font-size: 13px;
-        color: #8ea8c3;
-        margin-top: 4px;
-      }
-
-      .spec-banner {
-        background: #0d1f36;
-        color: #fff;
-        padding: 20px 40px;
-        display: flex;
-        gap: 48px;
-        align-items: center;
-        flex-wrap: wrap;
-      }
-      .spec-banner .spec-label {
-        font-size: 11px;
-        color: #36a9e1;
-        text-transform: uppercase;
-        letter-spacing: 2px;
-        margin-bottom: 2px;
-      }
-      .spec-banner .spec-value {
-        font-size: 20px;
-        font-weight: 700;
-      }
-      .spec-banner .spec-unit {
-        font-size: 12px;
-        color: #8ea8c3;
-        margin-left: 4px;
-      }
-
-      .container {
-        max-width: 1100px;
-        margin: 36px auto;
-        padding: 0 24px;
-      }
-
-      .legend {
-        display: flex;
-        gap: 24px;
-        align-items: center;
-        margin-bottom: 20px;
-        flex-wrap: wrap;
-      }
-      .legend-item {
-        display: flex;
-        align-items: center;
-        gap: 8px;
-        font-size: 13px;
-        color: #444;
-      }
-      .legend-badge {
-        font-size: 16px;
-      }
-
-      .section-title {
-        font-size: 16px;
-        font-weight: 700;
-        color: #0f0c26;
-        margin: 36px 0 0;
-        padding: 14px 16px 14px 0;
-        border-bottom: 2px solid #36a9e1;
-        display: flex;
-        align-items: center;
-        gap: 8px;
-        cursor: pointer;
-        user-select: none;
-        justify-content: space-between;
-      }
-      .section-title:hover {
-        color: #36a9e1;
-      }
-      .section-title .brand-icon {
-        font-size: 20px;
-      }
-      .section-title .title-left {
-        display: flex;
-        align-items: center;
-        gap: 8px;
-      }
-      .section-title .chevron {
-        font-size: 12px;
-        color: #36a9e1;
-        transition: transform 0.25s ease;
-        transform: rotate(0deg);
-        flex-shrink: 0;
-      }
-      .section-title.open .chevron {
-        transform: rotate(180deg);
-      }
-
-      .table-collapse {
-        max-height: 0;
-        overflow: hidden;
-        transition:
-          max-height 0.35s ease,
-          opacity 0.25s ease;
-        opacity: 0;
-        margin-bottom: 0;
-      }
-      .table-collapse.open {
-        max-height: 4000px;
-        opacity: 1;
-        margin-bottom: 8px;
-        padding-top: 12px;
-      }
-
-      table {
-        width: 100%;
-        border-collapse: collapse;
-        background: #fff;
-        border-radius: 10px;
-        overflow: hidden;
-        box-shadow: 0 2px 12px rgba(0, 0, 0, 0.07);
-        margin-bottom: 8px;
-      }
-      thead tr {
-        background: #1e2d42;
-        color: #fff;
-      }
-      thead th {
-        padding: 13px 16px;
-        text-align: center;
-        font-size: 12px;
-        font-weight: 600;
-        letter-spacing: 0.5px;
-      }
-      thead th.col-model {
-        text-align: left;
-        min-width: 220px;
-      }
-      tbody tr {
-        border-bottom: 1px solid #eef0f3;
-        transition: background 0.15s;
-      }
-      tbody tr:last-child {
-        border-bottom: none;
-      }
-      tbody tr:hover {
-        background: #f0f7ff;
-      }
-      tbody tr.incompatible {
-        background: #fafafa;
-        color: #999;
-      }
-      tbody tr.incompatible:hover {
-        background: #f5f5f5;
-      }
-      td {
-        padding: 11px 16px;
-        text-align: center;
-        font-size: 13px;
-      }
-      td.col-model {
-        text-align: left;
-        font-weight: 500;
-        color: #1a1a1a;
-      }
-      tbody tr.incompatible td.col-model {
-        color: #aaa;
-      }
-      td.hw-ok {
-        font-size: 18px;
-        color: #2ecc71;
-      }
-      td.hw-ng {
-        font-size: 18px;
-        color: #e74c3c;
-      }
-      td.sw-cell {
-        color: #ccc;
-        font-size: 12px;
-      }
-      td.note-cell {
-        font-size: 11px;
-        color: #aaa;
-        text-align: left;
-      }
-
-      .caution {
-        background: #fffbf0;
-        border: 1px solid #f0d070;
-        border-radius: 8px;
-        padding: 14px 18px;
-        font-size: 13px;
-        color: #7a6200;
-        margin-top: 24px;
-        line-height: 1.8;
-      }
-
-      .footer-note {
-        text-align: center;
-        font-size: 12px;
-        color: #999;
-        padding: 32px 0 48px;
-      }
-      .footer-note a {
-        color: #36a9e1;
-        text-decoration: none;
-      }
-
-      @media (max-width: 768px) {
-        header {
-          padding: 24px 20px;
-          gap: 12px;
-        }
-        header h1 {
-          font-size: 17px;
-        }
-        .spec-banner {
-          padding: 16px 20px;
-          gap: 24px;
-        }
-        .container {
-          padding: 0 12px;
-        }
-        table {
-          font-size: 12px;
-        }
-        th,
-        td {
-          padding: 9px 10px;
-        }
-        thead th.col-model {
-          min-width: 140px;
-        }
-      }
-    </style>
+    <link rel="stylesheet" href="./brand/guide.css" />
+    <link rel="stylesheet" href="./brand/compatibility.css" />
+    <title>DIVEROID WatchDive — Watch Compatibility Chart</title>
   </head>
-  <body>
+  <body class="compatibility">
     <header>
       <div>
-        <div class="logo-text">DIVEROID</div>
-        <h1>WATCHDIVE — Watch Compatibility Chart</h1>
+        <img class="brand-logo" src="./brand/logos/diveroid-wordmark-white-transparent.png" alt="DIVEROID" />
+        <h1>WatchDive — Watch Compatibility Chart</h1>
         <p>
           Two paths: ① <strong>available now</strong> — any watch that can
           <strong>install the WatchDive app</strong> and <strong>fits the WatchDive housing</strong> &nbsp;|&nbsp; ② <strong>coming soon</strong> — an app-only mode for watches with a built-in depth sensor (Apple Watch Ultra series). The app-only mode is <strong>not available yet</strong>; see the list below.
@@ -306,8 +42,9 @@
       </div>
 
       <div class="section-title">
-        <span class="title-left"><span class="brand-icon">⌚</span> Apple Watch</span>
+        <span class="title-left">Apple Watch</span>
       </div>
+      <div class="table-scroll">
       <table>
         <thead>
           <tr><th class="col-model">Model</th><th>Width (mm)</th><th>Height (mm)</th><th>Thickness (mm)</th><th>Status</th><th class="col-model">Notes</th></tr>
@@ -323,10 +60,12 @@
           <tr><td class="col-model">Apple Watch SE (1st &amp; 2nd gen, 44mm)</td><td>44.0</td><td>38.0</td><td>10.7</td><td class="hw-ok">✅</td><td class="note-cell"></td></tr>
         </tbody>
       </table>
+      </div>
 
       <div class="section-title">
-        <span class="title-left"><span class="brand-icon">⌚</span> Samsung Galaxy Watch</span>
+        <span class="title-left">Samsung Galaxy Watch</span>
       </div>
+      <div class="table-scroll">
       <table>
         <thead>
           <tr><th class="col-model">Model</th><th>Width (mm)</th><th>Height (mm)</th><th>Thickness (mm)</th><th>Status</th><th class="col-model">Notes</th></tr>
@@ -341,10 +80,12 @@
           <tr><td class="col-model">Galaxy Watch FE</td><td>40.4</td><td>39.3</td><td>9.8</td><td class="hw-ok">✅</td><td class="note-cell"></td></tr>
         </tbody>
       </table>
+      </div>
 
       <div class="section-title">
-        <span class="title-left"><span class="brand-icon">⌚</span> Google Pixel Watch</span>
+        <span class="title-left">Google Pixel Watch</span>
       </div>
+      <div class="table-scroll">
       <table>
         <thead>
           <tr><th class="col-model">Model</th><th>Width (mm)</th><th>Height (mm)</th><th>Thickness (mm)</th><th>Status</th><th class="col-model">Notes</th></tr>
@@ -355,10 +96,12 @@
           <tr><td class="col-model">Pixel Watch 2 / 1</td><td>41.0</td><td>41.0</td><td>12.3</td><td class="hw-ok">✅</td><td class="note-cell"></td></tr>
         </tbody>
       </table>
+      </div>
 
       <div class="section-title">
-        <span class="title-left"><span class="brand-icon">⌚</span> Other Wear OS</span>
+        <span class="title-left">Other Wear OS</span>
       </div>
+      <div class="table-scroll">
       <table>
         <thead>
           <tr><th class="col-model">Model</th><th>Width (mm)</th><th>Height (mm)</th><th>Thickness (mm)</th><th>Status</th><th class="col-model">Notes</th></tr>
@@ -370,10 +113,12 @@
           <tr class="incompatible"><td class="col-model">TicWatch Pro 5 / Enduro / Atlas</td><td>50.2</td><td>48.0</td><td>12.2</td><td class="hw-ng">❌</td><td class="note-cell">Too large for the housing</td></tr>
         </tbody>
       </table>
+      </div>
 
       <div class="section-title">
-        <span class="title-left"><span class="brand-icon">⌚</span> Garmin / Suunto / Fitbit / Amazfit / Huawei</span>
+        <span class="title-left">Garmin / Suunto / Fitbit / Amazfit / Huawei</span>
       </div>
+      <div class="table-scroll">
       <table>
         <thead>
           <tr><th class="col-model">Model</th><th>Width (mm)</th><th>Height (mm)</th><th>Thickness (mm)</th><th>Status</th><th class="col-model">Notes</th></tr>
@@ -387,6 +132,7 @@
           <tr class="incompatible"><td class="col-model">Huawei Watch (HarmonyOS)</td><td>—</td><td>—</td><td>—</td><td class="hw-ng">❌</td><td class="note-cell">No Google Play — cannot install the app</td></tr>
         </tbody>
       </table>
+      </div>
 
       <div class="caution">
         <strong>⚠️ Notes</strong><br />
@@ -398,7 +144,7 @@
       </div>
 
       <div class="footer-note">
-        DIVEROID WATCHDIVE &nbsp;|&nbsp; Watch Compatibility Reference<br />
+        DIVEROID WatchDive &nbsp;|&nbsp; Watch Compatibility Reference<br />
         Last verified: 2026-07-12
       </div>
     </div>

@@ -1,0 +1,10 @@
+before cases {'desktop': 23, 'mobile': 23} captures 46 issues {'browserErrors': 0, 'httpErrors': 0, 'requestFailures': 0, 'badImages': 0, 'badAnchors': 0, 'wideViewports': 0, 'testErrors': 0}
+before desktop QR [[200, 'http://127.0.0.1:8766/qr/'], [200, 'https://guide.diveroid.com/유저가이드_KR_1차.html']]
+before desktop language selection [['kr', 'ltr', '한국어'], ['en', 'ltr', 'English'], ['tw', 'ltr', '繁體中文'], ['jp', 'ltr', '日本語'], ['es', 'ltr', 'Español'], ['ar', 'rtl', 'العربية'], ['pt', 'ltr', 'Português'], ['it', 'ltr', 'Italiano']]
+before mobile QR [[200, 'http://127.0.0.1:8766/qr/'], [200, 'https://guide.diveroid.com/유저가이드_KR_1차.html']]
+before mobile language selection [['kr', 'ltr', '한국어'], ['en', 'ltr', 'English'], ['tw', 'ltr', '繁體中文'], ['jp', 'ltr', '日本語'], ['es', 'ltr', 'Español'], ['ar', 'rtl', 'العربية'], ['pt', 'ltr', 'Português'], ['it', 'ltr', 'Italiano']]
+after cases {'desktop': 23, 'mobile': 23} captures 46 issues {'browserErrors': 0, 'httpErrors': 0, 'requestFailures': 0, 'badImages': 0, 'badAnchors': 0, 'wideViewports': 0, 'testErrors': 0}
+after desktop QR [[200, 'http://127.0.0.1:8767/qr/'], [200, 'https://guide.diveroid.com/유저가이드_KR_1차.html']]
+after desktop language selection [['kr', 'ltr', '한국어'], ['en', 'ltr', 'English'], ['tw', 'ltr', '繁體中文'], ['jp', 'ltr', '日本語'], ['es', 'ltr', 'Español'], ['ar', 'rtl', 'العربية'], ['pt', 'ltr', 'Português'], ['it', 'ltr', 'Italiano']]
+after mobile QR [[200, 'http://127.0.0.1:8767/qr/'], [200, 'https://guide.diveroid.com/유저가이드_KR_1차.html']]
+after mobile language selection [['kr', 'ltr', '한국어'], ['en', 'ltr', 'English'], ['tw', 'ltr', '繁體中文'], ['jp', 'ltr', '日本語'], ['es', 'ltr', 'Español'], ['ar', 'rtl', 'العربية'], ['pt', 'ltr', 'Português'], ['it', 'ltr', 'Italiano']]
