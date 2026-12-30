@@ -22,6 +22,15 @@ docs/유저가이드_KR_1차.html: parse-before=0 parse-after=0 existing-resourc
 App3 main and script byte equality: True
 Baseline non-HTML and non-Markdown files: 237, changed: []
 Protected KR guide byte equality: True; SHA-256 f1355fb62e92e70d3f2919e9722563a7eed8631027111717d096960e0aee153d
+QR refresh and fallback point to https://guide.diveroid.com/유저가이드_KR_1차.html: True
+docs/universal-pro/en/index.html: removed from baseline=True 'to ensure safe diving'
+docs/watch-dive/en/index.html: removed from baseline=True 'Instead of buying a separate dive computer,'
+docs/watch-dive/en/index.html: removed from baseline=True 'The most affordable way into a dive computer for new divers'
+docs/watch-dive/kr/index.html: removed from baseline=True '전용 다이브컴퓨터를 새로 구입하지 않아도,'
+docs/watch-dive/kr/index.html: removed from baseline=True '다이빙 입문자를 위한 가장 합리적인 다이브컴퓨터 솔루션'
+docs/watch-dive/kr/index.html: removed from baseline=True '안심하고 입수하세요.'
+docs/watch-dive/kr/index.html: warranty text equality=True
+docs/watch-dive/en/index.html: warranty text equality=True
 External link targets (GET):
   200 https://watchdive.diveroid.com -> https://watchdive.diveroid.com/scuba
   200 https://www.diveroid.com -> https://www.diveroid.com

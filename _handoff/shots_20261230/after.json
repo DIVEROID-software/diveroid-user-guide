@@ -4,14 +4,9 @@
     "device": "desktop",
     "locale": "en-US",
     "javascript": true,
-    "navigationUrl": "http://127.0.0.1:8767/app3/kr/",
+    "navigationUrl": "http://127.0.0.1:18877/app3/kr/",
     "title": "DIVEROID App 3.0 사용자 가이드 | DIVEROID",
     "lang": "ko",
-    "viewport": [
-      1440,
-      900,
-      1440
-    ],
     "images": 48,
     "badImages": [],
     "badAnchors": [],
@@ -21,14 +16,28 @@
       "Spoqa Han Sans Neo 500",
       "Spoqa Han Sans Neo 600 800"
     ],
-    "screenshot": "_handoff/shots_20261230/after/app3_kr.desktop.jpg",
+    "viewport": {
+      "requested": [
+        1440,
+        900
+      ],
+      "inner": [
+        1440,
+        900
+      ],
+      "documentClientWidth": 1440,
+      "documentScrollWidth": 1440,
+      "documentElementWidth": 1440
+    },
+    "horizontalOverflow": false,
+    "screenshot": "after/app3_kr.desktop.jpg",
     "firstNavTarget": "intro",
-    "url": "http://127.0.0.1:8767/app3/kr/#intro",
-    "expected": "http://127.0.0.1:8767/app3/kr/",
+    "url": "http://127.0.0.1:18877/app3/kr/#intro",
+    "expected": "http://127.0.0.1:18877/app3/kr/",
     "documents": [
       [
         200,
-        "http://127.0.0.1:8767/app3/kr/"
+        "http://127.0.0.1:18877/app3/kr/"
       ]
     ],
     "httpErrors": [],
@@ -40,14 +49,9 @@
     "device": "desktop",
     "locale": "en-US",
     "javascript": true,
-    "navigationUrl": "http://127.0.0.1:8767/",
+    "navigationUrl": "http://127.0.0.1:18877/",
     "title": "DIVEROID User Guide",
     "lang": "ko",
-    "viewport": [
-      1440,
-      900,
-      1440
-    ],
     "images": 1,
     "badImages": [],
     "badAnchors": [],
@@ -56,13 +60,27 @@
       "Spoqa Han Sans Neo 400",
       "Spoqa Han Sans Neo 500"
     ],
-    "screenshot": "_handoff/shots_20261230/after/home.desktop.jpg",
-    "url": "http://127.0.0.1:8767/",
-    "expected": "http://127.0.0.1:8767/",
+    "viewport": {
+      "requested": [
+        1440,
+        900
+      ],
+      "inner": [
+        1440,
+        900
+      ],
+      "documentClientWidth": 1440,
+      "documentScrollWidth": 1440,
+      "documentElementWidth": 1440
+    },
+    "horizontalOverflow": false,
+    "screenshot": "after/home.desktop.jpg",
+    "url": "http://127.0.0.1:18877/",
+    "expected": "http://127.0.0.1:18877/",
     "documents": [
       [
         200,
-        "http://127.0.0.1:8767/"
+        "http://127.0.0.1:18877/"
       ]
     ],
     "httpErrors": [],
@@ -74,14 +92,9 @@
     "device": "desktop",
     "locale": "en-US",
     "javascript": true,
-    "navigationUrl": "http://127.0.0.1:8767/pro-controller/en/",
+    "navigationUrl": "http://127.0.0.1:18877/pro-controller/en/",
     "title": "PRO CONTROLLER user guide | DIVEROID",
     "lang": "en",
-    "viewport": [
-      1440,
-      900,
-      1440
-    ],
     "images": 2,
     "badImages": [],
     "badAnchors": [],
@@ -89,13 +102,27 @@
     "loadedFonts": [
       "Spoqa Han Sans Neo 400"
     ],
-    "screenshot": "_handoff/shots_20261230/after/pro-controller_en.desktop.jpg",
-    "url": "http://127.0.0.1:8767/pro-controller/en/",
-    "expected": "http://127.0.0.1:8767/pro-controller/en/",
+    "viewport": {
+      "requested": [
+        1440,
+        900
+      ],
+      "inner": [
+        1440,
+        900
+      ],
+      "documentClientWidth": 1440,
+      "documentScrollWidth": 1440,
+      "documentElementWidth": 1440
+    },
+    "horizontalOverflow": false,
+    "screenshot": "after/pro-controller_en.desktop.jpg",
+    "url": "http://127.0.0.1:18877/pro-controller/en/",
+    "expected": "http://127.0.0.1:18877/pro-controller/en/",
     "documents": [
       [
         200,
-        "http://127.0.0.1:8767/pro-controller/en/"
+        "http://127.0.0.1:18877/pro-controller/en/"
       ]
     ],
     "httpErrors": [],
@@ -107,14 +134,9 @@
     "device": "desktop",
     "locale": "en-US",
     "javascript": true,
-    "navigationUrl": "http://127.0.0.1:8767/pro-controller/kr/",
+    "navigationUrl": "http://127.0.0.1:18877/pro-controller/kr/",
     "title": "PRO CONTROLLER 사용자 가이드 | DIVEROID",
     "lang": "ko",
-    "viewport": [
-      1440,
-      900,
-      1440
-    ],
     "images": 2,
     "badImages": [],
     "badAnchors": [],
@@ -122,17 +144,31 @@
     "loadedFonts": [
       "Spoqa Han Sans Neo 400"
     ],
-    "screenshot": "_handoff/shots_20261230/after/pro-controller.desktop.jpg",
-    "url": "http://127.0.0.1:8767/pro-controller/kr/",
-    "expected": "http://127.0.0.1:8767/pro-controller/kr/",
+    "viewport": {
+      "requested": [
+        1440,
+        900
+      ],
+      "inner": [
+        1440,
+        900
+      ],
+      "documentClientWidth": 1440,
+      "documentScrollWidth": 1440,
+      "documentElementWidth": 1440
+    },
+    "horizontalOverflow": false,
+    "screenshot": "after/pro-controller.desktop.jpg",
+    "url": "http://127.0.0.1:18877/pro-controller/kr/",
+    "expected": "http://127.0.0.1:18877/pro-controller/kr/",
     "documents": [
       [
         200,
-        "http://127.0.0.1:8767/pro-controller/"
+        "http://127.0.0.1:18877/pro-controller/"
       ],
       [
         200,
-        "http://127.0.0.1:8767/pro-controller/kr/"
+        "http://127.0.0.1:18877/pro-controller/kr/"
       ]
     ],
     "httpErrors": [],
@@ -144,14 +180,9 @@
     "device": "desktop",
     "locale": "en-US",
     "javascript": true,
-    "navigationUrl": "http://127.0.0.1:8767/pro-controller/kr/",
+    "navigationUrl": "http://127.0.0.1:18877/pro-controller/kr/",
     "title": "PRO CONTROLLER 사용자 가이드 | DIVEROID",
     "lang": "ko",
-    "viewport": [
-      1440,
-      900,
-      1440
-    ],
     "images": 2,
     "badImages": [],
     "badAnchors": [],
@@ -159,13 +190,27 @@
     "loadedFonts": [
       "Spoqa Han Sans Neo 400"
     ],
-    "screenshot": "_handoff/shots_20261230/after/pro-controller_kr.desktop.jpg",
-    "url": "http://127.0.0.1:8767/pro-controller/kr/",
-    "expected": "http://127.0.0.1:8767/pro-controller/kr/",
+    "viewport": {
+      "requested": [
+        1440,
+        900
+      ],
+      "inner": [
+        1440,
+        900
+      ],
+      "documentClientWidth": 1440,
+      "documentScrollWidth": 1440,
+      "documentElementWidth": 1440
+    },
+    "horizontalOverflow": false,
+    "screenshot": "after/pro-controller_kr.desktop.jpg",
+    "url": "http://127.0.0.1:18877/pro-controller/kr/",
+    "expected": "http://127.0.0.1:18877/pro-controller/kr/",
     "documents": [
       [
         200,
-        "http://127.0.0.1:8767/pro-controller/kr/"
+        "http://127.0.0.1:18877/pro-controller/kr/"
       ]
     ],
     "httpErrors": [],
@@ -180,11 +225,6 @@
     "navigationUrl": "https://guide.diveroid.com/유저가이드_KR_1차.html",
     "title": "DIVEROID Universal Pro — 사용자 가이드",
     "lang": "ko",
-    "viewport": [
-      1440,
-      900,
-      1440
-    ],
     "images": 114,
     "badImages": [],
     "badAnchors": [],
@@ -197,13 +237,27 @@
       "Spoqa Han Sans Neo 100",
       "Font Awesome 6 Free 900"
     ],
-    "screenshot": "_handoff/shots_20261230/after/qr.desktop.jpg",
+    "viewport": {
+      "requested": [
+        1440,
+        900
+      ],
+      "inner": [
+        1440,
+        900
+      ],
+      "documentClientWidth": 1440,
+      "documentScrollWidth": 1440,
+      "documentElementWidth": 1440
+    },
+    "horizontalOverflow": false,
+    "screenshot": "after/qr.desktop.jpg",
     "url": "https://guide.diveroid.com/유저가이드_KR_1차.html",
     "expected": "https://guide.diveroid.com/유저가이드_KR_1차.html",
     "documents": [
       [
         200,
-        "http://127.0.0.1:8767/qr/"
+        "http://127.0.0.1:18877/qr/"
       ],
       [
         200,
@@ -219,31 +273,45 @@
     "device": "desktop",
     "locale": "en-US",
     "javascript": true,
-    "navigationUrl": "http://127.0.0.1:8767/smartphone-compatibility.html",
+    "navigationUrl": "http://127.0.0.1:18877/smartphone-compatibility.html",
     "title": "DIVEROID Universal Pro — Smartphone Compatibility Chart",
     "lang": "en",
-    "viewport": [
-      1440,
-      900,
-      1440
-    ],
     "images": 1,
     "badImages": [],
     "badAnchors": [],
     "pageFont": "\"Pangram Sans\", \"Helvetica Neue\", Arial, system-ui, sans-serif",
     "loadedFonts": [],
-    "screenshot": "_handoff/shots_20261230/after/smartphone-compatibility.desktop.jpg",
+    "viewport": {
+      "requested": [
+        1440,
+        900
+      ],
+      "inner": [
+        1440,
+        900
+      ],
+      "documentClientWidth": 1440,
+      "documentScrollWidth": 1440,
+      "documentElementWidth": 1440
+    },
+    "horizontalOverflow": false,
+    "screenshot": "after/smartphone-compatibility.desktop.jpg",
+    "chevronContrast": {
+      "foreground": "rgb(32, 23, 72)",
+      "background": "rgb(246, 250, 252)",
+      "ratio": 15.6538
+    },
     "tableToggle": [
       false,
       true,
       false
     ],
-    "url": "http://127.0.0.1:8767/smartphone-compatibility.html",
-    "expected": "http://127.0.0.1:8767/smartphone-compatibility.html",
+    "url": "http://127.0.0.1:18877/smartphone-compatibility.html",
+    "expected": "http://127.0.0.1:18877/smartphone-compatibility.html",
     "documents": [
       [
         200,
-        "http://127.0.0.1:8767/smartphone-compatibility.html"
+        "http://127.0.0.1:18877/smartphone-compatibility.html"
       ]
     ],
     "httpErrors": [],
@@ -255,14 +323,9 @@
     "device": "desktop",
     "locale": "en-US",
     "javascript": true,
-    "navigationUrl": "http://127.0.0.1:8767/universal-pro-2/en/",
+    "navigationUrl": "http://127.0.0.1:18877/universal-pro-2/en/",
     "title": "Universal Pro 2 user guide | DIVEROID",
     "lang": "en",
-    "viewport": [
-      1440,
-      900,
-      1440
-    ],
     "images": 1,
     "badImages": [],
     "badAnchors": [],
@@ -270,13 +333,27 @@
     "loadedFonts": [
       "Spoqa Han Sans Neo 400"
     ],
-    "screenshot": "_handoff/shots_20261230/after/universal-pro-2_en.desktop.jpg",
-    "url": "http://127.0.0.1:8767/universal-pro-2/en/",
-    "expected": "http://127.0.0.1:8767/universal-pro-2/en/",
+    "viewport": {
+      "requested": [
+        1440,
+        900
+      ],
+      "inner": [
+        1440,
+        900
+      ],
+      "documentClientWidth": 1440,
+      "documentScrollWidth": 1440,
+      "documentElementWidth": 1440
+    },
+    "horizontalOverflow": false,
+    "screenshot": "after/universal-pro-2_en.desktop.jpg",
+    "url": "http://127.0.0.1:18877/universal-pro-2/en/",
+    "expected": "http://127.0.0.1:18877/universal-pro-2/en/",
     "documents": [
       [
         200,
-        "http://127.0.0.1:8767/universal-pro-2/en/"
+        "http://127.0.0.1:18877/universal-pro-2/en/"
       ]
     ],
     "httpErrors": [],
@@ -288,14 +365,9 @@
     "device": "desktop",
     "locale": "en-US",
     "javascript": true,
-    "navigationUrl": "http://127.0.0.1:8767/universal-pro-2/kr/",
+    "navigationUrl": "http://127.0.0.1:18877/universal-pro-2/kr/",
     "title": "Universal Pro 2 사용자 가이드 | DIVEROID",
     "lang": "ko",
-    "viewport": [
-      1440,
-      900,
-      1440
-    ],
     "images": 1,
     "badImages": [],
     "badAnchors": [],
@@ -304,17 +376,31 @@
       "Spoqa Han Sans Neo 400",
       "Spoqa Han Sans Neo 500"
     ],
-    "screenshot": "_handoff/shots_20261230/after/universal-pro-2.desktop.jpg",
-    "url": "http://127.0.0.1:8767/universal-pro-2/kr/",
-    "expected": "http://127.0.0.1:8767/universal-pro-2/kr/",
+    "viewport": {
+      "requested": [
+        1440,
+        900
+      ],
+      "inner": [
+        1440,
+        900
+      ],
+      "documentClientWidth": 1440,
+      "documentScrollWidth": 1440,
+      "documentElementWidth": 1440
+    },
+    "horizontalOverflow": false,
+    "screenshot": "after/universal-pro-2.desktop.jpg",
+    "url": "http://127.0.0.1:18877/universal-pro-2/kr/",
+    "expected": "http://127.0.0.1:18877/universal-pro-2/kr/",
     "documents": [
       [
         200,
-        "http://127.0.0.1:8767/universal-pro-2/"
+        "http://127.0.0.1:18877/universal-pro-2/"
       ],
       [
         200,
-        "http://127.0.0.1:8767/universal-pro-2/kr/"
+        "http://127.0.0.1:18877/universal-pro-2/kr/"
       ]
     ],
     "httpErrors": [],
@@ -326,14 +412,9 @@
     "device": "desktop",
     "locale": "en-US",
     "javascript": true,
-    "navigationUrl": "http://127.0.0.1:8767/universal-pro-2/kr/",
+    "navigationUrl": "http://127.0.0.1:18877/universal-pro-2/kr/",
     "title": "Universal Pro 2 사용자 가이드 | DIVEROID",
     "lang": "ko",
-    "viewport": [
-      1440,
-      900,
-      1440
-    ],
     "images": 1,
     "badImages": [],
     "badAnchors": [],
@@ -342,13 +423,27 @@
       "Spoqa Han Sans Neo 400",
       "Spoqa Han Sans Neo 500"
     ],
-    "screenshot": "_handoff/shots_20261230/after/universal-pro-2_kr.desktop.jpg",
-    "url": "http://127.0.0.1:8767/universal-pro-2/kr/",
-    "expected": "http://127.0.0.1:8767/universal-pro-2/kr/",
+    "viewport": {
+      "requested": [
+        1440,
+        900
+      ],
+      "inner": [
+        1440,
+        900
+      ],
+      "documentClientWidth": 1440,
+      "documentScrollWidth": 1440,
+      "documentElementWidth": 1440
+    },
+    "horizontalOverflow": false,
+    "screenshot": "after/universal-pro-2_kr.desktop.jpg",
+    "url": "http://127.0.0.1:18877/universal-pro-2/kr/",
+    "expected": "http://127.0.0.1:18877/universal-pro-2/kr/",
     "documents": [
       [
         200,
-        "http://127.0.0.1:8767/universal-pro-2/kr/"
+        "http://127.0.0.1:18877/universal-pro-2/kr/"
       ]
     ],
     "httpErrors": [],
@@ -360,14 +455,9 @@
     "device": "desktop",
     "locale": "en-US",
     "javascript": true,
-    "navigationUrl": "http://127.0.0.1:8767/universal-pro-mini/en/",
+    "navigationUrl": "http://127.0.0.1:18877/universal-pro-mini/en/",
     "title": "Universal Pro & mini user guide | DIVEROID",
     "lang": "en",
-    "viewport": [
-      1440,
-      900,
-      1440
-    ],
     "images": 1,
     "badImages": [],
     "badAnchors": [],
@@ -375,13 +465,27 @@
     "loadedFonts": [
       "Spoqa Han Sans Neo 400"
     ],
-    "screenshot": "_handoff/shots_20261230/after/universal-pro-mini_en.desktop.jpg",
-    "url": "http://127.0.0.1:8767/universal-pro-mini/en/",
-    "expected": "http://127.0.0.1:8767/universal-pro-mini/en/",
+    "viewport": {
+      "requested": [
+        1440,
+        900
+      ],
+      "inner": [
+        1440,
+        900
+      ],
+      "documentClientWidth": 1440,
+      "documentScrollWidth": 1440,
+      "documentElementWidth": 1440
+    },
+    "horizontalOverflow": false,
+    "screenshot": "after/universal-pro-mini_en.desktop.jpg",
+    "url": "http://127.0.0.1:18877/universal-pro-mini/en/",
+    "expected": "http://127.0.0.1:18877/universal-pro-mini/en/",
     "documents": [
       [
         200,
-        "http://127.0.0.1:8767/universal-pro-mini/en/"
+        "http://127.0.0.1:18877/universal-pro-mini/en/"
       ]
     ],
     "httpErrors": [],
@@ -393,14 +497,9 @@
     "device": "desktop",
     "locale": "en-US",
     "javascript": true,
-    "navigationUrl": "http://127.0.0.1:8767/universal-pro-mini/kr/",
+    "navigationUrl": "http://127.0.0.1:18877/universal-pro-mini/kr/",
     "title": "Universal Pro & mini 사용자 가이드 | DIVEROID",
     "lang": "ko",
-    "viewport": [
-      1440,
-      900,
-      1440
-    ],
     "images": 1,
     "badImages": [],
     "badAnchors": [],
@@ -409,17 +508,31 @@
       "Spoqa Han Sans Neo 400",
       "Spoqa Han Sans Neo 500"
     ],
-    "screenshot": "_handoff/shots_20261230/after/universal-pro-mini.desktop.jpg",
-    "url": "http://127.0.0.1:8767/universal-pro-mini/kr/",
-    "expected": "http://127.0.0.1:8767/universal-pro-mini/kr/",
+    "viewport": {
+      "requested": [
+        1440,
+        900
+      ],
+      "inner": [
+        1440,
+        900
+      ],
+      "documentClientWidth": 1440,
+      "documentScrollWidth": 1440,
+      "documentElementWidth": 1440
+    },
+    "horizontalOverflow": false,
+    "screenshot": "after/universal-pro-mini.desktop.jpg",
+    "url": "http://127.0.0.1:18877/universal-pro-mini/kr/",
+    "expected": "http://127.0.0.1:18877/universal-pro-mini/kr/",
     "documents": [
       [
         200,
-        "http://127.0.0.1:8767/universal-pro-mini/"
+        "http://127.0.0.1:18877/universal-pro-mini/"
       ],
       [
         200,
-        "http://127.0.0.1:8767/universal-pro-mini/kr/"
+        "http://127.0.0.1:18877/universal-pro-mini/kr/"
       ]
     ],
     "httpErrors": [],
@@ -431,14 +544,9 @@
     "device": "desktop",
     "locale": "en-US",
     "javascript": true,
-    "navigationUrl": "http://127.0.0.1:8767/universal-pro-mini/kr/",
+    "navigationUrl": "http://127.0.0.1:18877/universal-pro-mini/kr/",
     "title": "Universal Pro & mini 사용자 가이드 | DIVEROID",
     "lang": "ko",
-    "viewport": [
-      1440,
-      900,
-      1440
-    ],
     "images": 1,
     "badImages": [],
     "badAnchors": [],
@@ -447,13 +555,27 @@
       "Spoqa Han Sans Neo 400",
       "Spoqa Han Sans Neo 500"
     ],
-    "screenshot": "_handoff/shots_20261230/after/universal-pro-mini_kr.desktop.jpg",
-    "url": "http://127.0.0.1:8767/universal-pro-mini/kr/",
-    "expected": "http://127.0.0.1:8767/universal-pro-mini/kr/",
+    "viewport": {
+      "requested": [
+        1440,
+        900
+      ],
+      "inner": [
+        1440,
+        900
+      ],
+      "documentClientWidth": 1440,
+      "documentScrollWidth": 1440,
+      "documentElementWidth": 1440
+    },
+    "horizontalOverflow": false,
+    "screenshot": "after/universal-pro-mini_kr.desktop.jpg",
+    "url": "http://127.0.0.1:18877/universal-pro-mini/kr/",
+    "expected": "http://127.0.0.1:18877/universal-pro-mini/kr/",
     "documents": [
       [
         200,
-        "http://127.0.0.1:8767/universal-pro-mini/kr/"
+        "http://127.0.0.1:18877/universal-pro-mini/kr/"
       ]
     ],
     "httpErrors": [],
@@ -465,14 +587,9 @@
     "device": "desktop",
     "locale": "en-US",
     "javascript": true,
-    "navigationUrl": "http://127.0.0.1:8767/universal-pro/en/",
+    "navigationUrl": "http://127.0.0.1:18877/universal-pro/en/",
     "title": "DIVEROID Universal Pro — English Guide",
     "lang": "en",
-    "viewport": [
-      1440,
-      900,
-      1440
-    ],
     "images": 1,
     "badImages": [],
     "badAnchors": [],
@@ -480,13 +597,27 @@
     "loadedFonts": [
       "Spoqa Han Sans Neo 400"
     ],
-    "screenshot": "_handoff/shots_20261230/after/universal-pro_en.desktop.jpg",
-    "url": "http://127.0.0.1:8767/universal-pro/en/",
-    "expected": "http://127.0.0.1:8767/universal-pro/en/",
+    "viewport": {
+      "requested": [
+        1440,
+        900
+      ],
+      "inner": [
+        1440,
+        900
+      ],
+      "documentClientWidth": 1440,
+      "documentScrollWidth": 1440,
+      "documentElementWidth": 1440
+    },
+    "horizontalOverflow": false,
+    "screenshot": "after/universal-pro_en.desktop.jpg",
+    "url": "http://127.0.0.1:18877/universal-pro/en/",
+    "expected": "http://127.0.0.1:18877/universal-pro/en/",
     "documents": [
       [
         200,
-        "http://127.0.0.1:8767/universal-pro/en/"
+        "http://127.0.0.1:18877/universal-pro/en/"
       ]
     ],
     "httpErrors": [],
@@ -498,14 +629,9 @@
     "device": "desktop",
     "locale": "en-US",
     "javascript": true,
-    "navigationUrl": "http://127.0.0.1:8767/유저가이드_KR_1차.html",
+    "navigationUrl": "http://127.0.0.1:18877/유저가이드_KR_1차.html",
     "title": "DIVEROID Universal Pro — 사용자 가이드",
     "lang": "ko",
-    "viewport": [
-      1440,
-      900,
-      1440
-    ],
     "images": 114,
     "badImages": [],
     "badAnchors": [],
@@ -518,17 +644,31 @@
       "Spoqa Han Sans Neo 100",
       "Font Awesome 6 Free 900"
     ],
-    "screenshot": "_handoff/shots_20261230/after/universal-pro.desktop.jpg",
-    "url": "http://127.0.0.1:8767/유저가이드_KR_1차.html",
-    "expected": "http://127.0.0.1:8767/유저가이드_KR_1차.html",
+    "viewport": {
+      "requested": [
+        1440,
+        900
+      ],
+      "inner": [
+        1440,
+        900
+      ],
+      "documentClientWidth": 1440,
+      "documentScrollWidth": 1440,
+      "documentElementWidth": 1440
+    },
+    "horizontalOverflow": false,
+    "screenshot": "after/universal-pro.desktop.jpg",
+    "url": "http://127.0.0.1:18877/유저가이드_KR_1차.html",
+    "expected": "http://127.0.0.1:18877/유저가이드_KR_1차.html",
     "documents": [
       [
         200,
-        "http://127.0.0.1:8767/universal-pro/"
+        "http://127.0.0.1:18877/universal-pro/"
       ],
       [
         200,
-        "http://127.0.0.1:8767/유저가이드_KR_1차.html"
+        "http://127.0.0.1:18877/유저가이드_KR_1차.html"
       ]
     ],
     "httpErrors": [],
@@ -540,14 +680,9 @@
     "device": "desktop",
     "locale": "en-US",
     "javascript": true,
-    "navigationUrl": "http://127.0.0.1:8767/유저가이드_KR_1차.html",
+    "navigationUrl": "http://127.0.0.1:18877/유저가이드_KR_1차.html",
     "title": "DIVEROID Universal Pro — 사용자 가이드",
     "lang": "ko",
-    "viewport": [
-      1440,
-      900,
-      1440
-    ],
     "images": 114,
     "badImages": [],
     "badAnchors": [],
@@ -560,17 +695,31 @@
       "Spoqa Han Sans Neo 100",
       "Font Awesome 6 Free 900"
     ],
-    "screenshot": "_handoff/shots_20261230/after/universal-pro_kr.desktop.jpg",
-    "url": "http://127.0.0.1:8767/유저가이드_KR_1차.html",
-    "expected": "http://127.0.0.1:8767/유저가이드_KR_1차.html",
+    "viewport": {
+      "requested": [
+        1440,
+        900
+      ],
+      "inner": [
+        1440,
+        900
+      ],
+      "documentClientWidth": 1440,
+      "documentScrollWidth": 1440,
+      "documentElementWidth": 1440
+    },
+    "horizontalOverflow": false,
+    "screenshot": "after/universal-pro_kr.desktop.jpg",
+    "url": "http://127.0.0.1:18877/유저가이드_KR_1차.html",
+    "expected": "http://127.0.0.1:18877/유저가이드_KR_1차.html",
     "documents": [
       [
         200,
-        "http://127.0.0.1:8767/universal-pro/kr/"
+        "http://127.0.0.1:18877/universal-pro/kr/"
       ],
       [
         200,
-        "http://127.0.0.1:8767/유저가이드_KR_1차.html"
+        "http://127.0.0.1:18877/유저가이드_KR_1차.html"
       ]
     ],
     "httpErrors": [],
@@ -582,26 +731,35 @@
     "device": "desktop",
     "locale": "en-US",
     "javascript": true,
-    "navigationUrl": "http://127.0.0.1:8767/watch-compatibility.html",
+    "navigationUrl": "http://127.0.0.1:18877/watch-compatibility.html",
     "title": "DIVEROID WatchDive — Watch Compatibility Chart",
     "lang": "en",
-    "viewport": [
-      1440,
-      900,
-      1440
-    ],
     "images": 1,
     "badImages": [],
     "badAnchors": [],
     "pageFont": "\"Pangram Sans\", \"Helvetica Neue\", Arial, system-ui, sans-serif",
     "loadedFonts": [],
-    "screenshot": "_handoff/shots_20261230/after/watch-compatibility.desktop.jpg",
-    "url": "http://127.0.0.1:8767/watch-compatibility.html",
-    "expected": "http://127.0.0.1:8767/watch-compatibility.html",
+    "viewport": {
+      "requested": [
+        1440,
+        900
+      ],
+      "inner": [
+        1440,
+        900
+      ],
+      "documentClientWidth": 1440,
+      "documentScrollWidth": 1440,
+      "documentElementWidth": 1440
+    },
+    "horizontalOverflow": false,
+    "screenshot": "after/watch-compatibility.desktop.jpg",
+    "url": "http://127.0.0.1:18877/watch-compatibility.html",
+    "expected": "http://127.0.0.1:18877/watch-compatibility.html",
     "documents": [
       [
         200,
-        "http://127.0.0.1:8767/watch-compatibility.html"
+        "http://127.0.0.1:18877/watch-compatibility.html"
       ]
     ],
     "httpErrors": [],
@@ -613,27 +771,36 @@
     "device": "desktop",
     "locale": "en-US",
     "javascript": true,
-    "navigationUrl": "http://127.0.0.1:8767/watch-dive/en/",
+    "navigationUrl": "http://127.0.0.1:18877/watch-dive/en/",
     "title": "WatchDive User Guide | DIVEROID",
     "lang": "en",
-    "viewport": [
-      1440,
-      900,
-      1440
-    ],
     "images": 13,
     "badImages": [],
     "badAnchors": [],
     "pageFont": "\"Pangram Sans\", \"Helvetica Neue\", Arial, system-ui, sans-serif",
     "loadedFonts": [],
-    "screenshot": "_handoff/shots_20261230/after/watch-dive_en.desktop.jpg",
+    "viewport": {
+      "requested": [
+        1440,
+        900
+      ],
+      "inner": [
+        1440,
+        900
+      ],
+      "documentClientWidth": 1440,
+      "documentScrollWidth": 1440,
+      "documentElementWidth": 1440
+    },
+    "horizontalOverflow": false,
+    "screenshot": "after/watch-dive_en.desktop.jpg",
     "firstNavTarget": "intro",
-    "url": "http://127.0.0.1:8767/watch-dive/en/#intro",
-    "expected": "http://127.0.0.1:8767/watch-dive/en/",
+    "url": "http://127.0.0.1:18877/watch-dive/en/#intro",
+    "expected": "http://127.0.0.1:18877/watch-dive/en/",
     "documents": [
       [
         200,
-        "http://127.0.0.1:8767/watch-dive/en/"
+        "http://127.0.0.1:18877/watch-dive/en/"
       ]
     ],
     "httpErrors": [],
@@ -645,30 +812,39 @@
     "device": "desktop",
     "locale": "en-US",
     "javascript": true,
-    "navigationUrl": "http://127.0.0.1:8767/watch-dive/en/",
+    "navigationUrl": "http://127.0.0.1:18877/watch-dive/en/",
     "title": "WatchDive User Guide | DIVEROID",
     "lang": "en",
-    "viewport": [
-      1440,
-      900,
-      1440
-    ],
     "images": 13,
     "badImages": [],
     "badAnchors": [],
     "pageFont": "\"Pangram Sans\", \"Helvetica Neue\", Arial, system-ui, sans-serif",
     "loadedFonts": [],
-    "screenshot": "_handoff/shots_20261230/after/watch-dive.desktop.jpg",
-    "url": "http://127.0.0.1:8767/watch-dive/en/",
-    "expected": "http://127.0.0.1:8767/watch-dive/en/",
+    "viewport": {
+      "requested": [
+        1440,
+        900
+      ],
+      "inner": [
+        1440,
+        900
+      ],
+      "documentClientWidth": 1440,
+      "documentScrollWidth": 1440,
+      "documentElementWidth": 1440
+    },
+    "horizontalOverflow": false,
+    "screenshot": "after/watch-dive.desktop.jpg",
+    "url": "http://127.0.0.1:18877/watch-dive/en/",
+    "expected": "http://127.0.0.1:18877/watch-dive/en/",
     "documents": [
       [
         200,
-        "http://127.0.0.1:8767/watch-dive/"
+        "http://127.0.0.1:18877/watch-dive/"
       ],
       [
         200,
-        "http://127.0.0.1:8767/watch-dive/en/"
+        "http://127.0.0.1:18877/watch-dive/en/"
       ]
     ],
     "httpErrors": [],
@@ -680,14 +856,9 @@
     "device": "desktop",
     "locale": "en-US",
     "javascript": true,
-    "navigationUrl": "http://127.0.0.1:8767/watch-dive/kr/",
+    "navigationUrl": "http://127.0.0.1:18877/watch-dive/kr/",
     "title": "WatchDive 사용자 가이드 | DIVEROID",
     "lang": "ko",
-    "viewport": [
-      1440,
-      900,
-      1440
-    ],
     "images": 13,
     "badImages": [],
     "badAnchors": [],
@@ -697,14 +868,28 @@
       "Spoqa Han Sans Neo 500",
       "Spoqa Han Sans Neo 600 800"
     ],
-    "screenshot": "_handoff/shots_20261230/after/watch-dive_kr.desktop.jpg",
+    "viewport": {
+      "requested": [
+        1440,
+        900
+      ],
+      "inner": [
+        1440,
+        900
+      ],
+      "documentClientWidth": 1440,
+      "documentScrollWidth": 1440,
+      "documentElementWidth": 1440
+    },
+    "horizontalOverflow": false,
+    "screenshot": "after/watch-dive_kr.desktop.jpg",
     "firstNavTarget": "intro",
-    "url": "http://127.0.0.1:8767/watch-dive/kr/#intro",
-    "expected": "http://127.0.0.1:8767/watch-dive/kr/",
+    "url": "http://127.0.0.1:18877/watch-dive/kr/#intro",
+    "expected": "http://127.0.0.1:18877/watch-dive/kr/",
     "documents": [
       [
         200,
-        "http://127.0.0.1:8767/watch-dive/kr/"
+        "http://127.0.0.1:18877/watch-dive/kr/"
       ]
     ],
     "httpErrors": [],
@@ -716,14 +901,9 @@
     "device": "desktop",
     "locale": "en-US",
     "javascript": true,
-    "navigationUrl": "http://127.0.0.1:8767/유저가이드_KR_1차.html",
+    "navigationUrl": "http://127.0.0.1:18877/유저가이드_KR_1차.html",
     "title": "DIVEROID Universal Pro — 사용자 가이드",
     "lang": "ko",
-    "viewport": [
-      1440,
-      900,
-      1440
-    ],
     "images": 114,
     "badImages": [],
     "badAnchors": [],
@@ -736,7 +916,21 @@
       "Spoqa Han Sans Neo 100",
       "Font Awesome 6 Free 900"
     ],
-    "screenshot": "_handoff/shots_20261230/after/유저가이드_KR_1차.desktop.jpg",
+    "viewport": {
+      "requested": [
+        1440,
+        900
+      ],
+      "inner": [
+        1440,
+        900
+      ],
+      "documentClientWidth": 1440,
+      "documentScrollWidth": 1440,
+      "documentElementWidth": 1440
+    },
+    "horizontalOverflow": false,
+    "screenshot": "after/유저가이드_KR_1차.desktop.jpg",
     "languages": [
       [
         "kr",
@@ -779,12 +973,12 @@
         "Italiano"
       ]
     ],
-    "url": "http://127.0.0.1:8767/유저가이드_KR_1차.html",
-    "expected": "http://127.0.0.1:8767/유저가이드_KR_1차.html",
+    "url": "http://127.0.0.1:18877/유저가이드_KR_1차.html",
+    "expected": "http://127.0.0.1:18877/유저가이드_KR_1차.html",
     "documents": [
       [
         200,
-        "http://127.0.0.1:8767/유저가이드_KR_1차.html"
+        "http://127.0.0.1:18877/유저가이드_KR_1차.html"
       ]
     ],
     "httpErrors": [],
@@ -796,14 +990,9 @@
     "device": "desktop",
     "locale": "ko-KR",
     "javascript": true,
-    "navigationUrl": "http://127.0.0.1:8767/watch-dive/kr/",
+    "navigationUrl": "http://127.0.0.1:18877/watch-dive/kr/",
     "title": "WatchDive 사용자 가이드 | DIVEROID",
     "lang": "ko",
-    "viewport": [
-      1440,
-      900,
-      1440
-    ],
     "images": 13,
     "badImages": [],
     "badAnchors": [],
@@ -813,17 +1002,31 @@
       "Spoqa Han Sans Neo 500",
       "Spoqa Han Sans Neo 600 800"
     ],
-    "screenshot": "_handoff/shots_20261230/after/watch-dive_ko-browser.desktop.jpg",
-    "url": "http://127.0.0.1:8767/watch-dive/kr/",
-    "expected": "http://127.0.0.1:8767/watch-dive/kr/",
+    "viewport": {
+      "requested": [
+        1440,
+        900
+      ],
+      "inner": [
+        1440,
+        900
+      ],
+      "documentClientWidth": 1440,
+      "documentScrollWidth": 1440,
+      "documentElementWidth": 1440
+    },
+    "horizontalOverflow": false,
+    "screenshot": "after/watch-dive_ko-browser.desktop.jpg",
+    "url": "http://127.0.0.1:18877/watch-dive/kr/",
+    "expected": "http://127.0.0.1:18877/watch-dive/kr/",
     "documents": [
       [
         200,
-        "http://127.0.0.1:8767/watch-dive/"
+        "http://127.0.0.1:18877/watch-dive/"
       ],
       [
         200,
-        "http://127.0.0.1:8767/watch-dive/kr/"
+        "http://127.0.0.1:18877/watch-dive/kr/"
       ]
     ],
     "httpErrors": [],
@@ -835,14 +1038,9 @@
     "device": "desktop",
     "locale": "en-US",
     "javascript": false,
-    "navigationUrl": "http://127.0.0.1:8767/watch-dive/",
+    "navigationUrl": "http://127.0.0.1:18877/watch-dive/",
     "title": "WatchDive User Guide | DIVEROID",
     "lang": "en",
-    "viewport": [
-      1440,
-      900,
-      1440
-    ],
     "images": 1,
     "badImages": [],
     "badAnchors": [],
@@ -850,13 +1048,47 @@
     "loadedFonts": [
       "Spoqa Han Sans Neo 400"
     ],
-    "screenshot": "_handoff/shots_20261230/after/watch-dive_no-js.desktop.jpg",
-    "url": "http://127.0.0.1:8767/watch-dive/",
-    "expected": "http://127.0.0.1:8767/watch-dive/",
+    "viewport": {
+      "requested": [
+        1440,
+        900
+      ],
+      "inner": [
+        1440,
+        900
+      ],
+      "documentClientWidth": 1440,
+      "documentScrollWidth": 1440,
+      "documentElementWidth": 1440
+    },
+    "horizontalOverflow": false,
+    "screenshot": "after/watch-dive_no-js.desktop.jpg",
+    "noJavaScriptDestinations": [
+      "http://127.0.0.1:18877/watch-dive/kr/",
+      "http://127.0.0.1:18877/watch-dive/en/"
+    ],
+    "url": "http://127.0.0.1:18877/watch-dive/en/",
+    "expected": "http://127.0.0.1:18877/watch-dive/",
     "documents": [
       [
         200,
-        "http://127.0.0.1:8767/watch-dive/"
+        "http://127.0.0.1:18877/watch-dive/"
+      ],
+      [
+        200,
+        "http://127.0.0.1:18877/watch-dive/"
+      ],
+      [
+        200,
+        "http://127.0.0.1:18877/watch-dive/kr/"
+      ],
+      [
+        200,
+        "http://127.0.0.1:18877/watch-dive/"
+      ],
+      [
+        200,
+        "http://127.0.0.1:18877/watch-dive/en/"
       ]
     ],
     "httpErrors": [],
@@ -868,14 +1100,9 @@
     "device": "mobile",
     "locale": "en-US",
     "javascript": true,
-    "navigationUrl": "http://127.0.0.1:8767/app3/kr/",
+    "navigationUrl": "http://127.0.0.1:18877/app3/kr/",
     "title": "DIVEROID App 3.0 사용자 가이드 | DIVEROID",
     "lang": "ko",
-    "viewport": [
-      390,
-      844,
-      390
-    ],
     "images": 48,
     "badImages": [],
     "badAnchors": [],
@@ -885,14 +1112,28 @@
       "Spoqa Han Sans Neo 500",
       "Spoqa Han Sans Neo 600 800"
     ],
-    "screenshot": "_handoff/shots_20261230/after/app3_kr.mobile.jpg",
+    "viewport": {
+      "requested": [
+        390,
+        844
+      ],
+      "inner": [
+        390,
+        844
+      ],
+      "documentClientWidth": 390,
+      "documentScrollWidth": 390,
+      "documentElementWidth": 390
+    },
+    "horizontalOverflow": false,
+    "screenshot": "after/app3_kr.mobile.jpg",
     "firstNavTarget": "intro",
-    "url": "http://127.0.0.1:8767/app3/kr/#intro",
-    "expected": "http://127.0.0.1:8767/app3/kr/",
+    "url": "http://127.0.0.1:18877/app3/kr/#intro",
+    "expected": "http://127.0.0.1:18877/app3/kr/",
     "documents": [
       [
         200,
-        "http://127.0.0.1:8767/app3/kr/"
+        "http://127.0.0.1:18877/app3/kr/"
       ]
     ],
     "httpErrors": [],
@@ -904,14 +1145,9 @@
     "device": "mobile",
     "locale": "en-US",
     "javascript": true,
-    "navigationUrl": "http://127.0.0.1:8767/",
+    "navigationUrl": "http://127.0.0.1:18877/",
     "title": "DIVEROID User Guide",
     "lang": "ko",
-    "viewport": [
-      390,
-      844,
-      390
-    ],
     "images": 1,
     "badImages": [],
     "badAnchors": [],
@@ -920,13 +1156,27 @@
       "Spoqa Han Sans Neo 400",
       "Spoqa Han Sans Neo 500"
     ],
-    "screenshot": "_handoff/shots_20261230/after/home.mobile.jpg",
-    "url": "http://127.0.0.1:8767/",
-    "expected": "http://127.0.0.1:8767/",
+    "viewport": {
+      "requested": [
+        390,
+        844
+      ],
+      "inner": [
+        390,
+        844
+      ],
+      "documentClientWidth": 390,
+      "documentScrollWidth": 390,
+      "documentElementWidth": 390
+    },
+    "horizontalOverflow": false,
+    "screenshot": "after/home.mobile.jpg",
+    "url": "http://127.0.0.1:18877/",
+    "expected": "http://127.0.0.1:18877/",
     "documents": [
       [
         200,
-        "http://127.0.0.1:8767/"
+        "http://127.0.0.1:18877/"
       ]
     ],
     "httpErrors": [],
@@ -938,14 +1188,9 @@
     "device": "mobile",
     "locale": "en-US",
     "javascript": true,
-    "navigationUrl": "http://127.0.0.1:8767/pro-controller/en/",
+    "navigationUrl": "http://127.0.0.1:18877/pro-controller/en/",
     "title": "PRO CONTROLLER user guide | DIVEROID",
     "lang": "en",
-    "viewport": [
-      390,
-      844,
-      390
-    ],
     "images": 2,
     "badImages": [],
     "badAnchors": [],
@@ -953,13 +1198,27 @@
     "loadedFonts": [
       "Spoqa Han Sans Neo 400"
     ],
-    "screenshot": "_handoff/shots_20261230/after/pro-controller_en.mobile.jpg",
-    "url": "http://127.0.0.1:8767/pro-controller/en/",
-    "expected": "http://127.0.0.1:8767/pro-controller/en/",
+    "viewport": {
+      "requested": [
+        390,
+        844
+      ],
+      "inner": [
+        390,
+        844
+      ],
+      "documentClientWidth": 390,
+      "documentScrollWidth": 390,
+      "documentElementWidth": 390
+    },
+    "horizontalOverflow": false,
+    "screenshot": "after/pro-controller_en.mobile.jpg",
+    "url": "http://127.0.0.1:18877/pro-controller/en/",
+    "expected": "http://127.0.0.1:18877/pro-controller/en/",
     "documents": [
       [
         200,
-        "http://127.0.0.1:8767/pro-controller/en/"
+        "http://127.0.0.1:18877/pro-controller/en/"
       ]
     ],
     "httpErrors": [],
@@ -971,14 +1230,9 @@
     "device": "mobile",
     "locale": "en-US",
     "javascript": true,
-    "navigationUrl": "http://127.0.0.1:8767/pro-controller/kr/",
+    "navigationUrl": "http://127.0.0.1:18877/pro-controller/kr/",
     "title": "PRO CONTROLLER 사용자 가이드 | DIVEROID",
     "lang": "ko",
-    "viewport": [
-      390,
-      844,
-      390
-    ],
     "images": 2,
     "badImages": [],
     "badAnchors": [],
@@ -986,17 +1240,31 @@
     "loadedFonts": [
       "Spoqa Han Sans Neo 400"
     ],
-    "screenshot": "_handoff/shots_20261230/after/pro-controller.mobile.jpg",
-    "url": "http://127.0.0.1:8767/pro-controller/kr/",
-    "expected": "http://127.0.0.1:8767/pro-controller/kr/",
+    "viewport": {
+      "requested": [
+        390,
+        844
+      ],
+      "inner": [
+        390,
+        844
+      ],
+      "documentClientWidth": 390,
+      "documentScrollWidth": 390,
+      "documentElementWidth": 390
+    },
+    "horizontalOverflow": false,
+    "screenshot": "after/pro-controller.mobile.jpg",
+    "url": "http://127.0.0.1:18877/pro-controller/kr/",
+    "expected": "http://127.0.0.1:18877/pro-controller/kr/",
     "documents": [
       [
         200,
-        "http://127.0.0.1:8767/pro-controller/"
+        "http://127.0.0.1:18877/pro-controller/"
       ],
       [
         200,
-        "http://127.0.0.1:8767/pro-controller/kr/"
+        "http://127.0.0.1:18877/pro-controller/kr/"
       ]
     ],
     "httpErrors": [],
@@ -1008,14 +1276,9 @@
     "device": "mobile",
     "locale": "en-US",
     "javascript": true,
-    "navigationUrl": "http://127.0.0.1:8767/pro-controller/kr/",
+    "navigationUrl": "http://127.0.0.1:18877/pro-controller/kr/",
     "title": "PRO CONTROLLER 사용자 가이드 | DIVEROID",
     "lang": "ko",
-    "viewport": [
-      390,
-      844,
-      390
-    ],
     "images": 2,
     "badImages": [],
     "badAnchors": [],
@@ -1023,13 +1286,27 @@
     "loadedFonts": [
       "Spoqa Han Sans Neo 400"
     ],
-    "screenshot": "_handoff/shots_20261230/after/pro-controller_kr.mobile.jpg",
-    "url": "http://127.0.0.1:8767/pro-controller/kr/",
-    "expected": "http://127.0.0.1:8767/pro-controller/kr/",
+    "viewport": {
+      "requested": [
+        390,
+        844
+      ],
+      "inner": [
+        390,
+        844
+      ],
+      "documentClientWidth": 390,
+      "documentScrollWidth": 390,
+      "documentElementWidth": 390
+    },
+    "horizontalOverflow": false,
+    "screenshot": "after/pro-controller_kr.mobile.jpg",
+    "url": "http://127.0.0.1:18877/pro-controller/kr/",
+    "expected": "http://127.0.0.1:18877/pro-controller/kr/",
     "documents": [
       [
         200,
-        "http://127.0.0.1:8767/pro-controller/kr/"
+        "http://127.0.0.1:18877/pro-controller/kr/"
       ]
     ],
     "httpErrors": [],
@@ -1044,11 +1321,6 @@
     "navigationUrl": "https://guide.diveroid.com/유저가이드_KR_1차.html",
     "title": "DIVEROID Universal Pro — 사용자 가이드",
     "lang": "ko",
-    "viewport": [
-      390,
-      844,
-      390
-    ],
     "images": 114,
     "badImages": [],
     "badAnchors": [],
@@ -1061,13 +1333,27 @@
       "Spoqa Han Sans Neo 100",
       "Font Awesome 6 Free 900"
     ],
-    "screenshot": "_handoff/shots_20261230/after/qr.mobile.jpg",
+    "viewport": {
+      "requested": [
+        390,
+        844
+      ],
+      "inner": [
+        390,
+        844
+      ],
+      "documentClientWidth": 390,
+      "documentScrollWidth": 390,
+      "documentElementWidth": 390
+    },
+    "horizontalOverflow": false,
+    "screenshot": "after/qr.mobile.jpg",
     "url": "https://guide.diveroid.com/유저가이드_KR_1차.html",
     "expected": "https://guide.diveroid.com/유저가이드_KR_1차.html",
     "documents": [
       [
         200,
-        "http://127.0.0.1:8767/qr/"
+        "http://127.0.0.1:18877/qr/"
       ],
       [
         200,
@@ -1083,31 +1369,45 @@
     "device": "mobile",
     "locale": "en-US",
     "javascript": true,
-    "navigationUrl": "http://127.0.0.1:8767/smartphone-compatibility.html",
+    "navigationUrl": "http://127.0.0.1:18877/smartphone-compatibility.html",
     "title": "DIVEROID Universal Pro — Smartphone Compatibility Chart",
     "lang": "en",
-    "viewport": [
-      390,
-      844,
-      390
-    ],
     "images": 1,
     "badImages": [],
     "badAnchors": [],
     "pageFont": "\"Pangram Sans\", \"Helvetica Neue\", Arial, system-ui, sans-serif",
     "loadedFonts": [],
-    "screenshot": "_handoff/shots_20261230/after/smartphone-compatibility.mobile.jpg",
+    "viewport": {
+      "requested": [
+        390,
+        844
+      ],
+      "inner": [
+        390,
+        844
+      ],
+      "documentClientWidth": 390,
+      "documentScrollWidth": 390,
+      "documentElementWidth": 390
+    },
+    "horizontalOverflow": false,
+    "screenshot": "after/smartphone-compatibility.mobile.jpg",
+    "chevronContrast": {
+      "foreground": "rgb(32, 23, 72)",
+      "background": "rgb(246, 250, 252)",
+      "ratio": 15.6538
+    },
     "tableToggle": [
       false,
       true,
       false
     ],
-    "url": "http://127.0.0.1:8767/smartphone-compatibility.html",
-    "expected": "http://127.0.0.1:8767/smartphone-compatibility.html",
+    "url": "http://127.0.0.1:18877/smartphone-compatibility.html",
+    "expected": "http://127.0.0.1:18877/smartphone-compatibility.html",
     "documents": [
       [
         200,
-        "http://127.0.0.1:8767/smartphone-compatibility.html"
+        "http://127.0.0.1:18877/smartphone-compatibility.html"
       ]
     ],
     "httpErrors": [],
@@ -1119,14 +1419,9 @@
     "device": "mobile",
     "locale": "en-US",
     "javascript": true,
-    "navigationUrl": "http://127.0.0.1:8767/universal-pro-2/en/",
+    "navigationUrl": "http://127.0.0.1:18877/universal-pro-2/en/",
     "title": "Universal Pro 2 user guide | DIVEROID",
     "lang": "en",
-    "viewport": [
-      390,
-      844,
-      390
-    ],
     "images": 1,
     "badImages": [],
     "badAnchors": [],
@@ -1134,13 +1429,27 @@
     "loadedFonts": [
       "Spoqa Han Sans Neo 400"
     ],
-    "screenshot": "_handoff/shots_20261230/after/universal-pro-2_en.mobile.jpg",
-    "url": "http://127.0.0.1:8767/universal-pro-2/en/",
-    "expected": "http://127.0.0.1:8767/universal-pro-2/en/",
+    "viewport": {
+      "requested": [
+        390,
+        844
+      ],
+      "inner": [
+        390,
+        844
+      ],
+      "documentClientWidth": 390,
+      "documentScrollWidth": 390,
+      "documentElementWidth": 390
+    },
+    "horizontalOverflow": false,
+    "screenshot": "after/universal-pro-2_en.mobile.jpg",
+    "url": "http://127.0.0.1:18877/universal-pro-2/en/",
+    "expected": "http://127.0.0.1:18877/universal-pro-2/en/",
     "documents": [
       [
         200,
-        "http://127.0.0.1:8767/universal-pro-2/en/"
+        "http://127.0.0.1:18877/universal-pro-2/en/"
       ]
     ],
     "httpErrors": [],
@@ -1152,14 +1461,9 @@
     "device": "mobile",
     "locale": "en-US",
     "javascript": true,
-    "navigationUrl": "http://127.0.0.1:8767/universal-pro-2/kr/",
+    "navigationUrl": "http://127.0.0.1:18877/universal-pro-2/kr/",
     "title": "Universal Pro 2 사용자 가이드 | DIVEROID",
     "lang": "ko",
-    "viewport": [
-      390,
-      844,
-      390
-    ],
     "images": 1,
     "badImages": [],
     "badAnchors": [],
@@ -1168,17 +1472,31 @@
       "Spoqa Han Sans Neo 400",
       "Spoqa Han Sans Neo 500"
     ],
-    "screenshot": "_handoff/shots_20261230/after/universal-pro-2.mobile.jpg",
-    "url": "http://127.0.0.1:8767/universal-pro-2/kr/",
-    "expected": "http://127.0.0.1:8767/universal-pro-2/kr/",
+    "viewport": {
+      "requested": [
+        390,
+        844
+      ],
+      "inner": [
+        390,
+        844
+      ],
+      "documentClientWidth": 390,
+      "documentScrollWidth": 390,
+      "documentElementWidth": 390
+    },
+    "horizontalOverflow": false,
+    "screenshot": "after/universal-pro-2.mobile.jpg",
+    "url": "http://127.0.0.1:18877/universal-pro-2/kr/",
+    "expected": "http://127.0.0.1:18877/universal-pro-2/kr/",
     "documents": [
       [
         200,
-        "http://127.0.0.1:8767/universal-pro-2/"
+        "http://127.0.0.1:18877/universal-pro-2/"
       ],
       [
         200,
-        "http://127.0.0.1:8767/universal-pro-2/kr/"
+        "http://127.0.0.1:18877/universal-pro-2/kr/"
       ]
     ],
     "httpErrors": [],
@@ -1190,14 +1508,9 @@
     "device": "mobile",
     "locale": "en-US",
     "javascript": true,
-    "navigationUrl": "http://127.0.0.1:8767/universal-pro-2/kr/",
+    "navigationUrl": "http://127.0.0.1:18877/universal-pro-2/kr/",
     "title": "Universal Pro 2 사용자 가이드 | DIVEROID",
     "lang": "ko",
-    "viewport": [
-      390,
-      844,
-      390
-    ],
     "images": 1,
     "badImages": [],
     "badAnchors": [],
@@ -1206,13 +1519,27 @@
       "Spoqa Han Sans Neo 400",
       "Spoqa Han Sans Neo 500"
     ],
-    "screenshot": "_handoff/shots_20261230/after/universal-pro-2_kr.mobile.jpg",
-    "url": "http://127.0.0.1:8767/universal-pro-2/kr/",
-    "expected": "http://127.0.0.1:8767/universal-pro-2/kr/",
+    "viewport": {
+      "requested": [
+        390,
+        844
+      ],
+      "inner": [
+        390,
+        844
+      ],
+      "documentClientWidth": 390,
+      "documentScrollWidth": 390,
+      "documentElementWidth": 390
+    },
+    "horizontalOverflow": false,
+    "screenshot": "after/universal-pro-2_kr.mobile.jpg",
+    "url": "http://127.0.0.1:18877/universal-pro-2/kr/",
+    "expected": "http://127.0.0.1:18877/universal-pro-2/kr/",
     "documents": [
       [
         200,
-        "http://127.0.0.1:8767/universal-pro-2/kr/"
+        "http://127.0.0.1:18877/universal-pro-2/kr/"
       ]
     ],
     "httpErrors": [],
@@ -1224,14 +1551,9 @@
     "device": "mobile",
     "locale": "en-US",
     "javascript": true,
-    "navigationUrl": "http://127.0.0.1:8767/universal-pro-mini/en/",
+    "navigationUrl": "http://127.0.0.1:18877/universal-pro-mini/en/",
     "title": "Universal Pro & mini user guide | DIVEROID",
     "lang": "en",
-    "viewport": [
-      390,
-      844,
-      390
-    ],
     "images": 1,
     "badImages": [],
     "badAnchors": [],
@@ -1239,13 +1561,27 @@
     "loadedFonts": [
       "Spoqa Han Sans Neo 400"
     ],
-    "screenshot": "_handoff/shots_20261230/after/universal-pro-mini_en.mobile.jpg",
-    "url": "http://127.0.0.1:8767/universal-pro-mini/en/",
-    "expected": "http://127.0.0.1:8767/universal-pro-mini/en/",
+    "viewport": {
+      "requested": [
+        390,
+        844
+      ],
+      "inner": [
+        390,
+        844
+      ],
+      "documentClientWidth": 390,
+      "documentScrollWidth": 390,
+      "documentElementWidth": 390
+    },
+    "horizontalOverflow": false,
+    "screenshot": "after/universal-pro-mini_en.mobile.jpg",
+    "url": "http://127.0.0.1:18877/universal-pro-mini/en/",
+    "expected": "http://127.0.0.1:18877/universal-pro-mini/en/",
     "documents": [
       [
         200,
-        "http://127.0.0.1:8767/universal-pro-mini/en/"
+        "http://127.0.0.1:18877/universal-pro-mini/en/"
       ]
     ],
     "httpErrors": [],
@@ -1257,14 +1593,9 @@
     "device": "mobile",
     "locale": "en-US",
     "javascript": true,
-    "navigationUrl": "http://127.0.0.1:8767/universal-pro-mini/kr/",
+    "navigationUrl": "http://127.0.0.1:18877/universal-pro-mini/kr/",
     "title": "Universal Pro & mini 사용자 가이드 | DIVEROID",
     "lang": "ko",
-    "viewport": [
-      390,
-      844,
-      390
-    ],
     "images": 1,
     "badImages": [],
     "badAnchors": [],
@@ -1273,17 +1604,31 @@
       "Spoqa Han Sans Neo 400",
       "Spoqa Han Sans Neo 500"
     ],
-    "screenshot": "_handoff/shots_20261230/after/universal-pro-mini.mobile.jpg",
-    "url": "http://127.0.0.1:8767/universal-pro-mini/kr/",
-    "expected": "http://127.0.0.1:8767/universal-pro-mini/kr/",
+    "viewport": {
+      "requested": [
+        390,
+        844
+      ],
+      "inner": [
+        390,
+        844
+      ],
+      "documentClientWidth": 390,
+      "documentScrollWidth": 390,
+      "documentElementWidth": 390
+    },
+    "horizontalOverflow": false,
+    "screenshot": "after/universal-pro-mini.mobile.jpg",
+    "url": "http://127.0.0.1:18877/universal-pro-mini/kr/",
+    "expected": "http://127.0.0.1:18877/universal-pro-mini/kr/",
     "documents": [
       [
         200,
-        "http://127.0.0.1:8767/universal-pro-mini/"
+        "http://127.0.0.1:18877/universal-pro-mini/"
       ],
       [
         200,
-        "http://127.0.0.1:8767/universal-pro-mini/kr/"
+        "http://127.0.0.1:18877/universal-pro-mini/kr/"
       ]
     ],
     "httpErrors": [],
@@ -1295,14 +1640,9 @@
     "device": "mobile",
     "locale": "en-US",
     "javascript": true,
-    "navigationUrl": "http://127.0.0.1:8767/universal-pro-mini/kr/",
+    "navigationUrl": "http://127.0.0.1:18877/universal-pro-mini/kr/",
     "title": "Universal Pro & mini 사용자 가이드 | DIVEROID",
     "lang": "ko",
-    "viewport": [
-      390,
-      844,
-      390
-    ],
     "images": 1,
     "badImages": [],
     "badAnchors": [],
@@ -1311,13 +1651,27 @@
       "Spoqa Han Sans Neo 400",
       "Spoqa Han Sans Neo 500"
     ],
-    "screenshot": "_handoff/shots_20261230/after/universal-pro-mini_kr.mobile.jpg",
-    "url": "http://127.0.0.1:8767/universal-pro-mini/kr/",
-    "expected": "http://127.0.0.1:8767/universal-pro-mini/kr/",
+    "viewport": {
+      "requested": [
+        390,
+        844
+      ],
+      "inner": [
+        390,
+        844
+      ],
+      "documentClientWidth": 390,
+      "documentScrollWidth": 390,
+      "documentElementWidth": 390
+    },
+    "horizontalOverflow": false,
+    "screenshot": "after/universal-pro-mini_kr.mobile.jpg",
+    "url": "http://127.0.0.1:18877/universal-pro-mini/kr/",
+    "expected": "http://127.0.0.1:18877/universal-pro-mini/kr/",
     "documents": [
       [
         200,
-        "http://127.0.0.1:8767/universal-pro-mini/kr/"
+        "http://127.0.0.1:18877/universal-pro-mini/kr/"
       ]
     ],
     "httpErrors": [],
@@ -1329,14 +1683,9 @@
     "device": "mobile",
     "locale": "en-US",
     "javascript": true,
-    "navigationUrl": "http://127.0.0.1:8767/universal-pro/en/",
+    "navigationUrl": "http://127.0.0.1:18877/universal-pro/en/",
     "title": "DIVEROID Universal Pro — English Guide",
     "lang": "en",
-    "viewport": [
-      390,
-      844,
-      390
-    ],
     "images": 1,
     "badImages": [],
     "badAnchors": [],
@@ -1344,13 +1693,27 @@
     "loadedFonts": [
       "Spoqa Han Sans Neo 400"
     ],
-    "screenshot": "_handoff/shots_20261230/after/universal-pro_en.mobile.jpg",
-    "url": "http://127.0.0.1:8767/universal-pro/en/",
-    "expected": "http://127.0.0.1:8767/universal-pro/en/",
+    "viewport": {
+      "requested": [
+        390,
+        844
+      ],
+      "inner": [
+        390,
+        844
+      ],
+      "documentClientWidth": 390,
+      "documentScrollWidth": 390,
+      "documentElementWidth": 390
+    },
+    "horizontalOverflow": false,
+    "screenshot": "after/universal-pro_en.mobile.jpg",
+    "url": "http://127.0.0.1:18877/universal-pro/en/",
+    "expected": "http://127.0.0.1:18877/universal-pro/en/",
     "documents": [
       [
         200,
-        "http://127.0.0.1:8767/universal-pro/en/"
+        "http://127.0.0.1:18877/universal-pro/en/"
       ]
     ],
     "httpErrors": [],
@@ -1362,14 +1725,9 @@
     "device": "mobile",
     "locale": "en-US",
     "javascript": true,
-    "navigationUrl": "http://127.0.0.1:8767/유저가이드_KR_1차.html",
+    "navigationUrl": "http://127.0.0.1:18877/유저가이드_KR_1차.html",
     "title": "DIVEROID Universal Pro — 사용자 가이드",
     "lang": "ko",
-    "viewport": [
-      390,
-      844,
-      390
-    ],
     "images": 114,
     "badImages": [],
     "badAnchors": [],
@@ -1382,17 +1740,31 @@
       "Spoqa Han Sans Neo 100",
       "Font Awesome 6 Free 900"
     ],
-    "screenshot": "_handoff/shots_20261230/after/universal-pro.mobile.jpg",
-    "url": "http://127.0.0.1:8767/유저가이드_KR_1차.html",
-    "expected": "http://127.0.0.1:8767/유저가이드_KR_1차.html",
+    "viewport": {
+      "requested": [
+        390,
+        844
+      ],
+      "inner": [
+        390,
+        844
+      ],
+      "documentClientWidth": 390,
+      "documentScrollWidth": 390,
+      "documentElementWidth": 390
+    },
+    "horizontalOverflow": false,
+    "screenshot": "after/universal-pro.mobile.jpg",
+    "url": "http://127.0.0.1:18877/유저가이드_KR_1차.html",
+    "expected": "http://127.0.0.1:18877/유저가이드_KR_1차.html",
     "documents": [
       [
         200,
-        "http://127.0.0.1:8767/universal-pro/"
+        "http://127.0.0.1:18877/universal-pro/"
       ],
       [
         200,
-        "http://127.0.0.1:8767/유저가이드_KR_1차.html"
+        "http://127.0.0.1:18877/유저가이드_KR_1차.html"
       ]
     ],
     "httpErrors": [],
@@ -1404,14 +1776,9 @@
     "device": "mobile",
     "locale": "en-US",
     "javascript": true,
-    "navigationUrl": "http://127.0.0.1:8767/유저가이드_KR_1차.html",
+    "navigationUrl": "http://127.0.0.1:18877/유저가이드_KR_1차.html",
     "title": "DIVEROID Universal Pro — 사용자 가이드",
     "lang": "ko",
-    "viewport": [
-      390,
-      844,
-      390
-    ],
     "images": 114,
     "badImages": [],
     "badAnchors": [],
@@ -1424,17 +1791,31 @@
       "Spoqa Han Sans Neo 100",
       "Font Awesome 6 Free 900"
     ],
-    "screenshot": "_handoff/shots_20261230/after/universal-pro_kr.mobile.jpg",
-    "url": "http://127.0.0.1:8767/유저가이드_KR_1차.html",
-    "expected": "http://127.0.0.1:8767/유저가이드_KR_1차.html",
+    "viewport": {
+      "requested": [
+        390,
+        844
+      ],
+      "inner": [
+        390,
+        844
+      ],
+      "documentClientWidth": 390,
+      "documentScrollWidth": 390,
+      "documentElementWidth": 390
+    },
+    "horizontalOverflow": false,
+    "screenshot": "after/universal-pro_kr.mobile.jpg",
+    "url": "http://127.0.0.1:18877/유저가이드_KR_1차.html",
+    "expected": "http://127.0.0.1:18877/유저가이드_KR_1차.html",
     "documents": [
       [
         200,
-        "http://127.0.0.1:8767/universal-pro/kr/"
+        "http://127.0.0.1:18877/universal-pro/kr/"
       ],
       [
         200,
-        "http://127.0.0.1:8767/유저가이드_KR_1차.html"
+        "http://127.0.0.1:18877/유저가이드_KR_1차.html"
       ]
     ],
     "httpErrors": [],
@@ -1446,26 +1827,35 @@
     "device": "mobile",
     "locale": "en-US",
     "javascript": true,
-    "navigationUrl": "http://127.0.0.1:8767/watch-compatibility.html",
+    "navigationUrl": "http://127.0.0.1:18877/watch-compatibility.html",
     "title": "DIVEROID WatchDive — Watch Compatibility Chart",
     "lang": "en",
-    "viewport": [
-      390,
-      844,
-      390
-    ],
     "images": 1,
     "badImages": [],
     "badAnchors": [],
     "pageFont": "\"Pangram Sans\", \"Helvetica Neue\", Arial, system-ui, sans-serif",
     "loadedFonts": [],
-    "screenshot": "_handoff/shots_20261230/after/watch-compatibility.mobile.jpg",
-    "url": "http://127.0.0.1:8767/watch-compatibility.html",
-    "expected": "http://127.0.0.1:8767/watch-compatibility.html",
+    "viewport": {
+      "requested": [
+        390,
+        844
+      ],
+      "inner": [
+        390,
+        844
+      ],
+      "documentClientWidth": 390,
+      "documentScrollWidth": 390,
+      "documentElementWidth": 390
+    },
+    "horizontalOverflow": false,
+    "screenshot": "after/watch-compatibility.mobile.jpg",
+    "url": "http://127.0.0.1:18877/watch-compatibility.html",
+    "expected": "http://127.0.0.1:18877/watch-compatibility.html",
     "documents": [
       [
         200,
-        "http://127.0.0.1:8767/watch-compatibility.html"
+        "http://127.0.0.1:18877/watch-compatibility.html"
       ]
     ],
     "httpErrors": [],
@@ -1477,27 +1867,36 @@
     "device": "mobile",
     "locale": "en-US",
     "javascript": true,
-    "navigationUrl": "http://127.0.0.1:8767/watch-dive/en/",
+    "navigationUrl": "http://127.0.0.1:18877/watch-dive/en/",
     "title": "WatchDive User Guide | DIVEROID",
     "lang": "en",
-    "viewport": [
-      390,
-      844,
-      390
-    ],
     "images": 13,
     "badImages": [],
     "badAnchors": [],
     "pageFont": "\"Pangram Sans\", \"Helvetica Neue\", Arial, system-ui, sans-serif",
     "loadedFonts": [],
-    "screenshot": "_handoff/shots_20261230/after/watch-dive_en.mobile.jpg",
+    "viewport": {
+      "requested": [
+        390,
+        844
+      ],
+      "inner": [
+        390,
+        844
+      ],
+      "documentClientWidth": 390,
+      "documentScrollWidth": 390,
+      "documentElementWidth": 390
+    },
+    "horizontalOverflow": false,
+    "screenshot": "after/watch-dive_en.mobile.jpg",
     "firstNavTarget": "intro",
-    "url": "http://127.0.0.1:8767/watch-dive/en/#intro",
-    "expected": "http://127.0.0.1:8767/watch-dive/en/",
+    "url": "http://127.0.0.1:18877/watch-dive/en/#intro",
+    "expected": "http://127.0.0.1:18877/watch-dive/en/",
     "documents": [
       [
         200,
-        "http://127.0.0.1:8767/watch-dive/en/"
+        "http://127.0.0.1:18877/watch-dive/en/"
       ]
     ],
     "httpErrors": [],
@@ -1509,30 +1908,39 @@
     "device": "mobile",
     "locale": "en-US",
     "javascript": true,
-    "navigationUrl": "http://127.0.0.1:8767/watch-dive/en/",
+    "navigationUrl": "http://127.0.0.1:18877/watch-dive/en/",
     "title": "WatchDive User Guide | DIVEROID",
     "lang": "en",
-    "viewport": [
-      390,
-      844,
-      390
-    ],
     "images": 13,
     "badImages": [],
     "badAnchors": [],
     "pageFont": "\"Pangram Sans\", \"Helvetica Neue\", Arial, system-ui, sans-serif",
     "loadedFonts": [],
-    "screenshot": "_handoff/shots_20261230/after/watch-dive.mobile.jpg",
-    "url": "http://127.0.0.1:8767/watch-dive/en/",
-    "expected": "http://127.0.0.1:8767/watch-dive/en/",
+    "viewport": {
+      "requested": [
+        390,
+        844
+      ],
+      "inner": [
+        390,
+        844
+      ],
+      "documentClientWidth": 390,
+      "documentScrollWidth": 390,
+      "documentElementWidth": 390
+    },
+    "horizontalOverflow": false,
+    "screenshot": "after/watch-dive.mobile.jpg",
+    "url": "http://127.0.0.1:18877/watch-dive/en/",
+    "expected": "http://127.0.0.1:18877/watch-dive/en/",
     "documents": [
       [
         200,
-        "http://127.0.0.1:8767/watch-dive/"
+        "http://127.0.0.1:18877/watch-dive/"
       ],
       [
         200,
-        "http://127.0.0.1:8767/watch-dive/en/"
+        "http://127.0.0.1:18877/watch-dive/en/"
       ]
     ],
     "httpErrors": [],
@@ -1544,14 +1952,9 @@
     "device": "mobile",
     "locale": "en-US",
     "javascript": true,
-    "navigationUrl": "http://127.0.0.1:8767/watch-dive/kr/",
+    "navigationUrl": "http://127.0.0.1:18877/watch-dive/kr/",
     "title": "WatchDive 사용자 가이드 | DIVEROID",
     "lang": "ko",
-    "viewport": [
-      390,
-      844,
-      390
-    ],
     "images": 13,
     "badImages": [],
     "badAnchors": [],
@@ -1561,14 +1964,28 @@
       "Spoqa Han Sans Neo 500",
       "Spoqa Han Sans Neo 600 800"
     ],
-    "screenshot": "_handoff/shots_20261230/after/watch-dive_kr.mobile.jpg",
+    "viewport": {
+      "requested": [
+        390,
+        844
+      ],
+      "inner": [
+        390,
+        844
+      ],
+      "documentClientWidth": 390,
+      "documentScrollWidth": 390,
+      "documentElementWidth": 390
+    },
+    "horizontalOverflow": false,
+    "screenshot": "after/watch-dive_kr.mobile.jpg",
     "firstNavTarget": "intro",
-    "url": "http://127.0.0.1:8767/watch-dive/kr/#intro",
-    "expected": "http://127.0.0.1:8767/watch-dive/kr/",
+    "url": "http://127.0.0.1:18877/watch-dive/kr/#intro",
+    "expected": "http://127.0.0.1:18877/watch-dive/kr/",
     "documents": [
       [
         200,
-        "http://127.0.0.1:8767/watch-dive/kr/"
+        "http://127.0.0.1:18877/watch-dive/kr/"
       ]
     ],
     "httpErrors": [],
@@ -1580,14 +1997,9 @@
     "device": "mobile",
     "locale": "en-US",
     "javascript": true,
-    "navigationUrl": "http://127.0.0.1:8767/유저가이드_KR_1차.html",
+    "navigationUrl": "http://127.0.0.1:18877/유저가이드_KR_1차.html",
     "title": "DIVEROID Universal Pro — 사용자 가이드",
     "lang": "ko",
-    "viewport": [
-      390,
-      844,
-      390
-    ],
     "images": 114,
     "badImages": [],
     "badAnchors": [],
@@ -1600,7 +2012,21 @@
       "Spoqa Han Sans Neo 100",
       "Font Awesome 6 Free 900"
     ],
-    "screenshot": "_handoff/shots_20261230/after/유저가이드_KR_1차.mobile.jpg",
+    "viewport": {
+      "requested": [
+        390,
+        844
+      ],
+      "inner": [
+        390,
+        844
+      ],
+      "documentClientWidth": 390,
+      "documentScrollWidth": 390,
+      "documentElementWidth": 390
+    },
+    "horizontalOverflow": false,
+    "screenshot": "after/유저가이드_KR_1차.mobile.jpg",
     "languages": [
       [
         "kr",
@@ -1643,12 +2069,12 @@
         "Italiano"
       ]
     ],
-    "url": "http://127.0.0.1:8767/유저가이드_KR_1차.html",
-    "expected": "http://127.0.0.1:8767/유저가이드_KR_1차.html",
+    "url": "http://127.0.0.1:18877/유저가이드_KR_1차.html",
+    "expected": "http://127.0.0.1:18877/유저가이드_KR_1차.html",
     "documents": [
       [
         200,
-        "http://127.0.0.1:8767/유저가이드_KR_1차.html"
+        "http://127.0.0.1:18877/유저가이드_KR_1차.html"
       ]
     ],
     "httpErrors": [],
@@ -1660,14 +2086,9 @@
     "device": "mobile",
     "locale": "ko-KR",
     "javascript": true,
-    "navigationUrl": "http://127.0.0.1:8767/watch-dive/kr/",
+    "navigationUrl": "http://127.0.0.1:18877/watch-dive/kr/",
     "title": "WatchDive 사용자 가이드 | DIVEROID",
     "lang": "ko",
-    "viewport": [
-      390,
-      844,
-      390
-    ],
     "images": 13,
     "badImages": [],
     "badAnchors": [],
@@ -1677,17 +2098,31 @@
       "Spoqa Han Sans Neo 500",
       "Spoqa Han Sans Neo 600 800"
     ],
-    "screenshot": "_handoff/shots_20261230/after/watch-dive_ko-browser.mobile.jpg",
-    "url": "http://127.0.0.1:8767/watch-dive/kr/",
-    "expected": "http://127.0.0.1:8767/watch-dive/kr/",
+    "viewport": {
+      "requested": [
+        390,
+        844
+      ],
+      "inner": [
+        390,
+        844
+      ],
+      "documentClientWidth": 390,
+      "documentScrollWidth": 390,
+      "documentElementWidth": 390
+    },
+    "horizontalOverflow": false,
+    "screenshot": "after/watch-dive_ko-browser.mobile.jpg",
+    "url": "http://127.0.0.1:18877/watch-dive/kr/",
+    "expected": "http://127.0.0.1:18877/watch-dive/kr/",
     "documents": [
       [
         200,
-        "http://127.0.0.1:8767/watch-dive/"
+        "http://127.0.0.1:18877/watch-dive/"
       ],
       [
         200,
-        "http://127.0.0.1:8767/watch-dive/kr/"
+        "http://127.0.0.1:18877/watch-dive/kr/"
       ]
     ],
     "httpErrors": [],
@@ -1699,14 +2134,9 @@
     "device": "mobile",
     "locale": "en-US",
     "javascript": false,
-    "navigationUrl": "http://127.0.0.1:8767/watch-dive/",
+    "navigationUrl": "http://127.0.0.1:18877/watch-dive/",
     "title": "WatchDive User Guide | DIVEROID",
     "lang": "en",
-    "viewport": [
-      390,
-      844,
-      390
-    ],
     "images": 1,
     "badImages": [],
     "badAnchors": [],
@@ -1714,13 +2144,47 @@
     "loadedFonts": [
       "Spoqa Han Sans Neo 400"
     ],
-    "screenshot": "_handoff/shots_20261230/after/watch-dive_no-js.mobile.jpg",
-    "url": "http://127.0.0.1:8767/watch-dive/",
-    "expected": "http://127.0.0.1:8767/watch-dive/",
+    "viewport": {
+      "requested": [
+        390,
+        844
+      ],
+      "inner": [
+        390,
+        844
+      ],
+      "documentClientWidth": 390,
+      "documentScrollWidth": 390,
+      "documentElementWidth": 390
+    },
+    "horizontalOverflow": false,
+    "screenshot": "after/watch-dive_no-js.mobile.jpg",
+    "noJavaScriptDestinations": [
+      "http://127.0.0.1:18877/watch-dive/kr/",
+      "http://127.0.0.1:18877/watch-dive/en/"
+    ],
+    "url": "http://127.0.0.1:18877/watch-dive/en/",
+    "expected": "http://127.0.0.1:18877/watch-dive/",
     "documents": [
       [
         200,
-        "http://127.0.0.1:8767/watch-dive/"
+        "http://127.0.0.1:18877/watch-dive/"
+      ],
+      [
+        200,
+        "http://127.0.0.1:18877/watch-dive/"
+      ],
+      [
+        200,
+        "http://127.0.0.1:18877/watch-dive/kr/"
+      ],
+      [
+        200,
+        "http://127.0.0.1:18877/watch-dive/"
+      ],
+      [
+        200,
+        "http://127.0.0.1:18877/watch-dive/en/"
       ]
     ],
     "httpErrors": [],

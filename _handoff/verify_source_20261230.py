@@ -14,6 +14,18 @@ import html5lib
 
 PUBLIC_SITE = "https://guide.diveroid.com"
 LEGACY = Path("docs/유저가이드_KR_1차.html")
+REMOVED_CLAIMS = {
+    Path("docs/universal-pro/en/index.html"): ("to ensure safe diving",),
+    Path("docs/watch-dive/en/index.html"): (
+        "Instead of buying a separate dive computer,",
+        "The most affordable way into a dive computer for new divers",
+    ),
+    Path("docs/watch-dive/kr/index.html"): (
+        "전용 다이브컴퓨터를 새로 구입하지 않아도,",
+        "다이빙 입문자를 위한 가장 합리적인 다이브컴퓨터 솔루션",
+        "안심하고 입수하세요.",
+    ),
+}
 
 
 def parse(path):
@@ -75,6 +87,10 @@ def table_text(tree, normalize_watch_name):
     return tables
 
 
+def normalized_text(node):
+    return " ".join(" ".join(node.itertext()).split())
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--baseline", type=Path, required=True)
@@ -121,6 +137,25 @@ def main():
 
     legacy_same = hash_file(args.baseline / LEGACY) == hash_file(LEGACY)
     print(f"Protected KR guide byte equality: {legacy_same}; SHA-256 {hash_file(LEGACY)}")
+    qr_target = PUBLIC_SITE + "/" + LEGACY.name
+    qr = after[Path("docs/qr/index.html")][2]
+    qr_equal = qr["redirects"] == [f"0; url={qr_target}"] and qr["hrefs"][qr_target] == 1
+    print(f"QR refresh and fallback point to {qr_target}: {qr_equal}")
+
+    for path, claims in REMOVED_CLAIMS.items():
+        old_text = normalized_text(before[path][0].find("body"))
+        new_text = normalized_text(after[path][0].find("body"))
+        for claim in claims:
+            removed = claim in old_text and claim not in new_text
+            print(f"{path}: removed from baseline={removed} {claim!r}")
+            failures += int(not removed)
+    for path in (Path("docs/watch-dive/kr/index.html"), Path("docs/watch-dive/en/index.html")):
+        old_warranty = before[path][0].find('.//section[@id="warranty"]')
+        new_warranty = after[path][0].find('.//section[@id="warranty"]')
+        warranty_equal = normalized_text(old_warranty) == normalized_text(new_warranty)
+        print(f"{path}: warranty text equality={warranty_equal}")
+        failures += int(not warranty_equal)
+
     print("External link targets (GET):")
     for url in sorted(external):
         try:
@@ -128,7 +163,7 @@ def main():
                 print(f"  {response.status} {url} -> {response.geturl()}")
         except Exception as error:
             print(f"  {url}: {error}")
-    return bool(failures or not app_content_equal or changed_assets or not legacy_same)
+    return bool(failures or not app_content_equal or changed_assets or not legacy_same or not qr_equal)
 
 
 if __name__ == "__main__":

@@ -1,15 +1,37 @@
-8766 / [320, 320, None]
-8766 /app3/kr/ [320, 350, None]
-8766 /watch-dive/kr/ [320, 320, None]
-8766 /watch-dive/en/ [320, 320, None]
-8766 /watch-compatibility.html [320, 580, None]
-8766 /smartphone-compatibility.html [320, 320, None]
-8766 /pro-controller/en/ [320, 320, None]
-8767 / [320, 320, None]
-8767 /app3/kr/ [320, 320, None]
-8767 /watch-dive/kr/ [320, 320, 220]
-8767 /watch-dive/en/ [320, 320, 220]
-8767 /watch-compatibility.html [320, 320, None]
-8767 /smartphone-compatibility.html [320, 320, None]
-8767 /pro-controller/en/ [320, 320, 240]
-WatchDive guide footer language links: KR -> EN -> KR
+port=18876 phase=before
+320px ja-JP automatic entry: http://127.0.0.1:18876/watch-dive/en/
+/: {'requested': [320, 740], 'inner': [320, 740], 'documentClientWidth': 320, 'documentScrollWidth': 320, 'documentElementWidth': 320}; product-logo=Nonepx
+/app3/kr/: {'requested': [320, 740], 'inner': [350, 810], 'documentClientWidth': 320, 'documentScrollWidth': 350, 'documentElementWidth': 320}; product-logo=Nonepx
+/watch-dive/kr/: {'requested': [320, 740], 'inner': [320, 740], 'documentClientWidth': 320, 'documentScrollWidth': 320, 'documentElementWidth': 320}; product-logo=Nonepx
+/watch-dive/en/: {'requested': [320, 740], 'inner': [320, 740], 'documentClientWidth': 320, 'documentScrollWidth': 320, 'documentElementWidth': 320}; product-logo=Nonepx
+/watch-compatibility.html: {'requested': [320, 740], 'inner': [604, 1397], 'documentClientWidth': 320, 'documentScrollWidth': 604, 'documentElementWidth': 320}; product-logo=Nonepx
+/smartphone-compatibility.html: {'requested': [320, 740], 'inner': [320, 740], 'documentClientWidth': 320, 'documentScrollWidth': 320, 'documentElementWidth': 320}; product-logo=Nonepx
+  Chevron collapsed: {'foreground': 'rgb(54, 169, 225)', 'background': 'rgb(244, 246, 249)', 'ratio': 2.4493}; expanded: {'foreground': 'rgb(54, 169, 225)', 'background': 'rgb(244, 246, 249)', 'ratio': 2.4493}
+  Open phone table (client, content, scrolled, height): [296, 623, 327, 1819]
+  Tap cycle: collapsed → expanded (indicator reversed) → collapsed
+/pro-controller/en/: {'requested': [320, 740], 'inner': [320, 740], 'documentClientWidth': 320, 'documentScrollWidth': 320, 'documentElementWidth': 320}; product-logo=Nonepx
+port=18878 phase=before
+320px ja-JP automatic entry: http://127.0.0.1:18878/watch-dive/en/
+/: {'requested': [320, 740], 'inner': [320, 740], 'documentClientWidth': 320, 'documentScrollWidth': 320, 'documentElementWidth': 320}; product-logo=Nonepx
+/app3/kr/: {'requested': [320, 740], 'inner': [320, 740], 'documentClientWidth': 320, 'documentScrollWidth': 320, 'documentElementWidth': 320}; product-logo=Nonepx
+/watch-dive/kr/: {'requested': [320, 740], 'inner': [320, 740], 'documentClientWidth': 320, 'documentScrollWidth': 320, 'documentElementWidth': 320}; product-logo=220px
+/watch-dive/en/: {'requested': [320, 740], 'inner': [320, 740], 'documentClientWidth': 320, 'documentScrollWidth': 320, 'documentElementWidth': 320}; product-logo=220px
+/watch-compatibility.html: {'requested': [320, 740], 'inner': [320, 740], 'documentClientWidth': 320, 'documentScrollWidth': 320, 'documentElementWidth': 320}; product-logo=Nonepx
+/smartphone-compatibility.html: {'requested': [320, 740], 'inner': [320, 740], 'documentClientWidth': 320, 'documentScrollWidth': 320, 'documentElementWidth': 320}; product-logo=Nonepx
+  Chevron collapsed: {'foreground': 'rgb(54, 169, 225)', 'background': 'rgb(246, 250, 252)', 'ratio': 2.5253}; expanded: {'foreground': 'rgb(54, 169, 225)', 'background': 'rgb(246, 250, 252)', 'ratio': 2.5253}
+  Open phone table (client, content, scrolled, height): [296, 621, 325, 1821]
+  Tap cycle: collapsed → expanded (indicator reversed) → collapsed
+/pro-controller/en/: {'requested': [320, 740], 'inner': [320, 740], 'documentClientWidth': 320, 'documentScrollWidth': 320, 'documentElementWidth': 320}; product-logo=240px
+port=18877 phase=after
+320px ja-JP automatic entry: http://127.0.0.1:18877/watch-dive/en/
+/: {'requested': [320, 740], 'inner': [320, 740], 'documentClientWidth': 320, 'documentScrollWidth': 320, 'documentElementWidth': 320}; product-logo=Nonepx
+/app3/kr/: {'requested': [320, 740], 'inner': [320, 740], 'documentClientWidth': 320, 'documentScrollWidth': 320, 'documentElementWidth': 320}; product-logo=Nonepx
+/watch-dive/kr/: {'requested': [320, 740], 'inner': [320, 740], 'documentClientWidth': 320, 'documentScrollWidth': 320, 'documentElementWidth': 320}; product-logo=220px
+/watch-dive/en/: {'requested': [320, 740], 'inner': [320, 740], 'documentClientWidth': 320, 'documentScrollWidth': 320, 'documentElementWidth': 320}; product-logo=220px
+/watch-compatibility.html: {'requested': [320, 740], 'inner': [320, 740], 'documentClientWidth': 320, 'documentScrollWidth': 320, 'documentElementWidth': 320}; product-logo=Nonepx
+  Watch table scroll (client, content, scrolled): [296, 588, 292]
+/smartphone-compatibility.html: {'requested': [320, 740], 'inner': [320, 740], 'documentClientWidth': 320, 'documentScrollWidth': 320, 'documentElementWidth': 320}; product-logo=Nonepx
+  Chevron collapsed: {'foreground': 'rgb(32, 23, 72)', 'background': 'rgb(246, 250, 252)', 'ratio': 15.6538}; expanded: {'foreground': 'rgb(32, 23, 72)', 'background': 'rgb(246, 250, 252)', 'ratio': 15.6538}
+  Open phone table (client, content, scrolled, height): [296, 621, 325, 1821]
+  Tap cycle: collapsed → expanded (indicator reversed) → collapsed
+/pro-controller/en/: {'requested': [320, 740], 'inner': [320, 740], 'documentClientWidth': 320, 'documentScrollWidth': 320, 'documentElementWidth': 320}; product-logo=240px

@@ -18,3 +18,21 @@ Official logo SHA-256 (the source SVG/PNG bytes are unchanged)
 7fc996a0dee356ae2a254025c399f65d58f8e306e556e9b53f1e2ceae70a6218  docs/brand/logos/diveroid-wordmark-white-transparent.png
 404b549d8f4821753fcb35f749b5da8680a3ce0cb78a29af5be7748a41177074  docs/brand/logos/pro-controller-primary.svg
 ac0d16e901ebaaa370c1632b95b6605ccd9da7ad0e4ebfe1bb13ccb873de34ac  docs/brand/logos/watchdive-primary.svg
+
+2026-12-31 KST follow-up
+
+Live legacy guide recheck: HTTP 200 at the same absolute URL. SHA-256 matches
+the tracked protected file: f1355fb62e92e70d3f2919e9722563a7eed8631027111717d096960e0aee153d
+
+Hub live token CSS: v0.3.1; Deep Violet #201748, Surface Blue #36A9E1,
+light Canvas #F6FAFC. The header records approved Pangram Sans use via
+@font-face in v0.2.0. The Hub font page asks readers to check license scope
+for external distribution.
+
+Font inventory against c235f7f291e65b6d76f3598b6e8cc6a92a0c1959:
+  docs/brand/fonts/SpoqaHanSansNeo-Bold.woff2 (Spoqa Han Sans Neo, Bold)
+  docs/brand/fonts/SpoqaHanSansNeo-Medium.woff2 (Spoqa Han Sans Neo, Medium)
+  docs/brand/fonts/SpoqaHanSansNeo-Regular.woff2 (Spoqa Han Sans Neo, Regular)
+  docs/brand/fonts/OFL-Spoqa.txt (license text)
+The Pangram Sans @font-face rules in docs/brand/guide.css reference local()
+only. No Pangram font file, hosted font URL, or inline font payload was added.
