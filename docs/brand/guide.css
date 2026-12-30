@@ -1,0 +1,291 @@
+/* DIVEROID Hub diveroid.css v0.3.1 — guide surface, type and signal tokens. */
+@font-face {
+  font-family: "Pangram Sans";
+  src: local("PP Pangram Sans Regular"), local("Pangram Sans Regular");
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Pangram Sans";
+  src: local("PP Pangram Sans Medium"), local("Pangram Sans Medium");
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Pangram Sans";
+  src: local("PP Pangram Sans Semibold"), local("Pangram Sans Semibold");
+  font-weight: 600 800;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Spoqa Han Sans Neo";
+  src: url("fonts/SpoqaHanSansNeo-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Spoqa Han Sans Neo";
+  src: url("fonts/SpoqaHanSansNeo-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Spoqa Han Sans Neo";
+  src: url("fonts/SpoqaHanSansNeo-Bold.woff2") format("woff2");
+  font-weight: 600 800;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+  --dv-font-latin: "Pangram Sans", "Helvetica Neue", Arial, system-ui, sans-serif;
+  --dv-font-ko: "Spoqa Han Sans Neo", "Apple SD Gothic Neo", system-ui, sans-serif;
+  --dv-color-deep-violet: #201748;
+  --dv-color-dark-violet: #18143d;
+  --dv-color-mid-violet: #3d2683;
+  --dv-color-surface-blue: #36a9e1;
+  --dv-color-foam: #eef9ff;
+  --dv-color-mark-lavender: #ede6ff;
+  --dv-color-bg-canvas: #f6fafc;
+  --dv-color-bg-surface: #fff;
+  --dv-color-bg-subtle: #eaf2f6;
+  --dv-color-text-primary: #10212e;
+  --dv-color-text-secondary: #36505e;
+  --dv-color-text-muted: #526b7a;
+  --dv-color-text-on-brand: #fff;
+  --dv-color-border-subtle: #d5e3ea;
+  --dv-color-border-strong: #b4c8d3;
+  --dv-color-border-focus: #1a668e;
+  --dv-color-signal-warning: #8a5a00;
+  --dv-color-signal-warning-bg: #fff0c9;
+  --dv-color-signal-success: #177552;
+  --dv-color-signal-danger: #b6382e;
+  --dv-color-signal-danger-bg: #ffe1dc;
+  --dv-color-action-primary-hover: #30206d;
+  --dv-radius-md: 0.5rem;
+  --dv-radius-lg: 0.75rem;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--dv-color-bg-canvas);
+  color: var(--dv-color-text-primary);
+  font-family: var(--dv-font-latin);
+}
+
+body:lang(ko), [lang="ko"] {
+  font-family: var(--dv-font-ko);
+  letter-spacing: -0.01em;
+  word-break: keep-all;
+}
+
+[lang="en"] {
+  font-family: var(--dv-font-latin);
+}
+
+h1, h2, h3 {
+  line-height: 1.35;
+  text-wrap: balance;
+}
+
+button {
+  font-family: inherit;
+}
+
+a {
+  color: var(--dv-color-mid-violet);
+}
+
+:is(a, button, input, select, textarea, [tabindex]):focus-visible {
+  outline: 3px solid var(--dv-color-border-focus);
+  outline-offset: 3px;
+}
+
+.brand-logo {
+  display: block;
+  width: 160px;
+  max-width: 100%;
+  height: auto;
+}
+
+.product-logo {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.guide-status {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 2rem 1rem;
+  line-height: 1.6;
+}
+
+/* Immediate redirects do not need to start a webfont download. */
+.guide-redirect:lang(ko) {
+  font-family: "Apple SD Gothic Neo", system-ui, sans-serif;
+}
+
+.guide-status main {
+  width: min(100%, 36rem);
+  padding: clamp(1.25rem, 5vw, 3rem);
+  background: var(--dv-color-bg-surface);
+  border: 1px solid var(--dv-color-border-subtle);
+  border-top: 4px solid var(--dv-color-surface-blue);
+  border-radius: var(--dv-radius-lg);
+  overflow-wrap: break-word;
+}
+
+.guide-status h1 {
+  margin: 1.5rem 0 0.75rem;
+  color: var(--dv-color-deep-violet);
+  font-size: clamp(1.625rem, 5vw, 2rem);
+  font-weight: 500;
+}
+
+.guide-status .product-logo {
+  width: 240px;
+}
+
+.guide-status p {
+  color: var(--dv-color-text-secondary);
+}
+
+.guide-status a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  margin-right: 1rem;
+}
+
+.guide-status .safety-warning {
+  margin: 1rem 0;
+  padding: 1rem;
+  background: var(--dv-color-signal-warning-bg);
+  border-left: 4px solid var(--dv-color-signal-warning);
+  border-radius: var(--dv-radius-md);
+}
+
+.guide-status .safety-warning p {
+  color: var(--dv-color-text-primary);
+  margin: 0.25rem 0 0;
+}
+
+.guide-directory {
+  padding: 0 max(1.25rem, calc((100% - 64rem) / 2));
+  line-height: 1.6;
+}
+
+.guide-directory header {
+  padding: clamp(2.5rem, 7vw, 5rem) 0 2rem;
+}
+
+.guide-directory h1 {
+  color: var(--dv-color-deep-violet);
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 500;
+  margin: 1.25rem 0 0.25rem;
+}
+
+.guide-directory .subtitle {
+  margin: 0;
+  color: var(--dv-color-text-secondary);
+}
+
+.guide-directory .grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: 1rem;
+}
+
+.guide-directory .card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1.25rem;
+  border: 1px solid var(--dv-color-border-subtle);
+  border-radius: var(--dv-radius-lg);
+  background: var(--dv-color-bg-surface);
+}
+
+.guide-directory .card.active {
+  border-top: 4px solid var(--dv-color-surface-blue);
+}
+
+.guide-directory .card.coming-soon {
+  background: var(--dv-color-bg-subtle);
+}
+
+.guide-directory .card-tag {
+  color: var(--dv-color-text-muted);
+  font-size: 0.8125rem;
+}
+
+.guide-directory .card-title {
+  margin: 0.25rem 0;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.guide-directory .card-desc {
+  color: var(--dv-color-text-secondary);
+}
+
+.guide-directory .card-link {
+  color: var(--dv-color-deep-violet);
+  text-decoration: none;
+}
+
+.guide-directory .card-link:hover .card-title {
+  text-decoration: underline;
+}
+
+.guide-directory .card-langs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: auto;
+}
+
+.guide-directory .lang-btn {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: 0 0.75rem;
+  border: 1px solid var(--dv-color-border-strong);
+  border-radius: var(--dv-radius-md);
+  background: var(--dv-color-foam);
+  text-decoration: none;
+}
+
+.guide-directory .lang-btn:hover {
+  background: var(--dv-color-mid-violet);
+  color: var(--dv-color-text-on-brand);
+}
+
+.guide-directory footer {
+  padding: 3rem 0 2rem;
+  color: var(--dv-color-text-muted);
+  font-size: 0.8125rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+
+  *, *::before, *::after {
+    animation-duration: 1ms !important;
+    transition-duration: 1ms !important;
+  }
+}

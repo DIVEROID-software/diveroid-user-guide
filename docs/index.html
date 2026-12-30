@@ -2,185 +2,62 @@
 <html lang="ko">
   <head>
     <meta charset="UTF-8" />
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/gh/spoqa/spoqa-han-sans@latest/css/SpoqaHanSansNeo.css"
-    />
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./brand/guide.css" />
     <title>DIVEROID User Guide</title>
-    <style>
-      * {
-        margin: 0;
-        padding: 0;
-        box-sizing: border-box;
-      }
-      body {
-        background: #0f0c26;
-        color: #fff;
-        font-family:
-          "Spoqa Han Sans Neo", "Apple SD Gothic Neo", "Noto Sans KR",
-          "Malgun Gothic", sans-serif;
-        min-height: 100vh;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        padding: 60px 20px;
-      }
-      .logo {
-        font-size: 13px;
-        letter-spacing: 4px;
-        color: #36a9e1;
-        text-transform: uppercase;
-        margin-bottom: 12px;
-      }
-      h1 {
-        font-size: 28px;
-        font-weight: 300;
-        letter-spacing: 2px;
-        color: #fff;
-        margin-bottom: 8px;
-      }
-      .subtitle {
-        font-size: 14px;
-        color: #6c8492;
-        margin-bottom: 60px;
-      }
-      .grid {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-        gap: 16px;
-        width: 100%;
-        max-width: 900px;
-      }
-      .card {
-        background: #18143d;
-        border: 1px solid #2a2357;
-        border-radius: 12px;
-        padding: 28px;
-        text-decoration: none;
-        transition:
-          border-color 0.2s,
-          transform 0.2s;
-        display: flex;
-        flex-direction: column;
-        min-height: 200px;
-      }
-      .card:hover {
-        border-color: #36a9e1;
-        transform: translateY(-2px);
-      }
-      .card.active {
-        border-color: #36a9e133;
-      }
-      .card.coming-soon {
-        opacity: 0.5;
-        cursor: default;
-        pointer-events: none;
-      }
-      .card-tag {
-        font-size: 10px;
-        letter-spacing: 2px;
-        text-transform: uppercase;
-        color: #36a9e1;
-        margin-bottom: 10px;
-      }
-      .card-tag.soon {
-        color: #6c8492;
-      }
-      .card-title {
-        font-size: 18px;
-        font-weight: 600;
-        color: #fff;
-        margin-bottom: 8px;
-      }
-      .card-desc {
-        font-size: 13px;
-        color: #6c8492;
-        line-height: 1.6;
-      }
-      .card-link {
-        display: block;
-        text-decoration: none;
-        color: inherit;
-      }
-      .card-langs {
-        margin-top: auto;
-        padding-top: 16px;
-        display: flex;
-        gap: 8px;
-        flex-wrap: wrap;
-      }
-      .lang-btn {
-        font-size: 11px;
-        padding: 4px 10px;
-        border-radius: 20px;
-        background: #2a2357;
-        color: #8da7b5;
-        text-decoration: none;
-        pointer-events: all;
-      }
-      .lang-btn:hover {
-        background: #36a9e1;
-        color: #fff;
-      }
-      footer {
-        margin-top: 80px;
-        font-size: 12px;
-        color: #36505e;
-      }
-    </style>
   </head>
-  <body>
-    <div class="logo">DIVEROID</div>
-    <h1>User Guide</h1>
-    <p class="subtitle">제품을 선택하세요 / Select your product</p>
+  <body class="guide-directory">
+    <header>
+      <img class="brand-logo" src="./brand/logos/diveroid-wordmark-color-transparent.png" alt="DIVEROID" />
+      <h1>사용자 가이드</h1>
+      <p class="subtitle">제품을 선택하세요. <span lang="en">Select your product.</span></p>
+    </header>
 
-    <div class="grid">
+    <main class="grid">
       <div class="card active">
         <a href="./universal-pro/kr/" class="card-link">
-          <div class="card-tag">Available Now</div>
-          <div class="card-title">Universal Pro</div>
-          <div class="card-desc">스마트폰용 수중카메라 하우징 + 전용 앱</div>
+          <div class="card-tag">가이드 제공</div>
+          <h2 class="card-title" lang="en">Universal Pro</h2>
+          <div class="card-desc">스마트폰으로 수중 촬영을 할 수 있는 하우징과 전용 앱</div>
         </a>
         <div class="card-langs">
-          <a class="lang-btn" href="./universal-pro/kr/">🇰🇷 한국어</a>
-          <a class="lang-btn" href="./universal-pro/en/">🇺🇸 English</a>
+          <a class="lang-btn" href="./universal-pro/kr/">한국어</a>
+          <a class="lang-btn" lang="en" href="./universal-pro/en/">English</a>
         </div>
       </div>
 
       <div class="card coming-soon">
-        <div class="card-tag soon">Coming Soon</div>
-        <div class="card-title">Universal Pro & Mini</div>
-        <div class="card-desc">다이빙 컴퓨터 + 방수 하우징 All in One</div>
+        <div class="card-tag soon">가이드 준비 중</div>
+        <h2 class="card-title" lang="en">Universal Pro &amp; mini</h2>
+        <div class="card-desc">다이빙 컴퓨터와 방수 하우징을 하나로</div>
       </div>
 
       <div class="card coming-soon">
-        <div class="card-tag soon">Coming Soon</div>
-        <div class="card-title">Universal Pro 2</div>
+        <div class="card-tag soon">가이드 준비 중</div>
+        <h2 class="card-title" lang="en">Universal Pro 2</h2>
         <div class="card-desc">차세대 수중카메라 하우징</div>
       </div>
 
       <div class="card active">
         <a href="./watch-dive/kr/" class="card-link">
-          <div class="card-tag">Available Now</div>
-          <div class="card-title">Watch Dive</div>
+          <div class="card-tag">가이드 제공</div>
+          <h2 class="card-title" lang="en">WatchDive</h2>
           <div class="card-desc">
-            스마트워치를 다이빙 컴퓨터로 — 방수 하우징 + 전용 앱
+            방수 하우징과 전용 앱으로 스마트워치를 다이빙 컴퓨터로 활용하세요.
           </div>
         </a>
         <div class="card-langs">
-          <a class="lang-btn" href="./watch-dive/kr/">🇰🇷 한국어</a>
-          <a class="lang-btn" href="./watch-dive/en/">🇺🇸 English</a>
+          <a class="lang-btn" href="./watch-dive/kr/">한국어</a>
+          <a class="lang-btn" lang="en" href="./watch-dive/en/">English</a>
         </div>
       </div>
 
       <div class="card coming-soon">
-        <div class="card-tag soon">Coming Soon</div>
-        <div class="card-title">Pro Controller</div>
+        <div class="card-tag soon">가이드 준비 중</div>
+        <h2 class="card-title" lang="en">PRO CONTROLLER</h2>
         <div class="card-desc">수중 촬영 전용 컨트롤러</div>
       </div>
-    </div>
+    </main>
 
     <footer>© 2026 Oceanwick Inc. — DIVEROID</footer>
   </body>

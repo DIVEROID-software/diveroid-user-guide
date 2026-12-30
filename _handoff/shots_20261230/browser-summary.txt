@@ -1,0 +1,54 @@
+Playwright 1.58.0 / Chromium 145.0.7632.6
+Runs at identical configured desktop 1440x900 and mobile 390x844 dimensions.
+before.zip: 46 JPEGs decoded, dimensions and original bytes verified, CRC OK, SHA-256 0508c08bb705a52011be44b53e0284ad02d9ca1c7a1ad50bb64ad932a652f6fb
+before routes by device: {'desktop': 23, 'mobile': 23}, issues: {'browserErrors': 0, 'httpErrors': 0, 'requestFailures': 0, 'badImages': 0, 'badAnchors': 0, 'horizontalOverflow': 1, 'testError': 0}
+before desktop /qr/ (en-US, JS=True): https://guide.diveroid.com/유저가이드_KR_1차.html
+  document HTTP responses: [[200, 'http://127.0.0.1:18876/qr/'], [200, 'https://guide.diveroid.com/유저가이드_KR_1차.html']]
+before desktop /smartphone-compatibility.html (en-US, JS=True): http://127.0.0.1:18876/smartphone-compatibility.html
+  viewport={'requested': [1440, 900], 'inner': [1440, 900], 'documentClientWidth': 1440, 'documentScrollWidth': 1440, 'documentElementWidth': 1440}; contrast={'foreground': 'rgb(54, 169, 225)', 'background': 'rgb(244, 246, 249)', 'ratio': 2.4493}; toggle=[False, True, False]
+before desktop /universal-pro-2/ (en-US, JS=True): http://127.0.0.1:18876/universal-pro-2/kr/
+before desktop /universal-pro-mini/ (en-US, JS=True): http://127.0.0.1:18876/universal-pro-mini/kr/
+before desktop /watch-compatibility.html (en-US, JS=True): http://127.0.0.1:18876/watch-compatibility.html
+  viewport={'requested': [1440, 900], 'inner': [1440, 900], 'documentClientWidth': 1440, 'documentScrollWidth': 1440, 'documentElementWidth': 1440}; contrast=None; toggle=None
+before desktop /watch-dive/ (en-US, JS=True): http://127.0.0.1:18876/watch-dive/en/
+before desktop /watch-dive/ (ko-KR, JS=True): http://127.0.0.1:18876/watch-dive/kr/
+before desktop /watch-dive/ (en-US, JS=False): http://127.0.0.1:18876/watch-dive/
+  Both fallback links clicked: ['http://127.0.0.1:18876/watch-dive/kr/', 'http://127.0.0.1:18876/watch-dive/en/']
+before mobile /qr/ (en-US, JS=True): https://guide.diveroid.com/유저가이드_KR_1차.html
+  document HTTP responses: [[200, 'http://127.0.0.1:18876/qr/'], [200, 'https://guide.diveroid.com/유저가이드_KR_1차.html']]
+before mobile /smartphone-compatibility.html (en-US, JS=True): http://127.0.0.1:18876/smartphone-compatibility.html
+  viewport={'requested': [390, 844], 'inner': [390, 844], 'documentClientWidth': 390, 'documentScrollWidth': 390, 'documentElementWidth': 390}; contrast={'foreground': 'rgb(54, 169, 225)', 'background': 'rgb(244, 246, 249)', 'ratio': 2.4493}; toggle=[False, True, False]
+before mobile /universal-pro-2/ (en-US, JS=True): http://127.0.0.1:18876/universal-pro-2/kr/
+before mobile /universal-pro-mini/ (en-US, JS=True): http://127.0.0.1:18876/universal-pro-mini/kr/
+before mobile /watch-compatibility.html (en-US, JS=True): http://127.0.0.1:18876/watch-compatibility.html
+  viewport={'requested': [390, 844], 'inner': [604, 1308], 'documentClientWidth': 390, 'documentScrollWidth': 604, 'documentElementWidth': 390}; contrast=None; toggle=None
+before mobile /watch-dive/ (en-US, JS=True): http://127.0.0.1:18876/watch-dive/en/
+before mobile /watch-dive/ (ko-KR, JS=True): http://127.0.0.1:18876/watch-dive/kr/
+before mobile /watch-dive/ (en-US, JS=False): http://127.0.0.1:18876/watch-dive/
+  Both fallback links clicked: ['http://127.0.0.1:18876/watch-dive/kr/', 'http://127.0.0.1:18876/watch-dive/en/']
+after.zip: 46 JPEGs decoded, dimensions and original bytes verified, CRC OK, SHA-256 b4e5b81ba39330d30ca40f8b4a87869c533c389fcb420019b713145abf07626b
+after routes by device: {'desktop': 23, 'mobile': 23}, issues: {'browserErrors': 0, 'httpErrors': 0, 'requestFailures': 0, 'badImages': 0, 'badAnchors': 0, 'horizontalOverflow': 0, 'testError': 0}
+after desktop /qr/ (en-US, JS=True): https://guide.diveroid.com/유저가이드_KR_1차.html
+  document HTTP responses: [[200, 'http://127.0.0.1:18877/qr/'], [200, 'https://guide.diveroid.com/유저가이드_KR_1차.html']]
+after desktop /smartphone-compatibility.html (en-US, JS=True): http://127.0.0.1:18877/smartphone-compatibility.html
+  viewport={'requested': [1440, 900], 'inner': [1440, 900], 'documentClientWidth': 1440, 'documentScrollWidth': 1440, 'documentElementWidth': 1440}; contrast={'foreground': 'rgb(32, 23, 72)', 'background': 'rgb(246, 250, 252)', 'ratio': 15.6538}; toggle=[False, True, False]
+after desktop /universal-pro-2/ (en-US, JS=True): http://127.0.0.1:18877/universal-pro-2/kr/
+after desktop /universal-pro-mini/ (en-US, JS=True): http://127.0.0.1:18877/universal-pro-mini/kr/
+after desktop /watch-compatibility.html (en-US, JS=True): http://127.0.0.1:18877/watch-compatibility.html
+  viewport={'requested': [1440, 900], 'inner': [1440, 900], 'documentClientWidth': 1440, 'documentScrollWidth': 1440, 'documentElementWidth': 1440}; contrast=None; toggle=None
+after desktop /watch-dive/ (en-US, JS=True): http://127.0.0.1:18877/watch-dive/en/
+after desktop /watch-dive/ (ko-KR, JS=True): http://127.0.0.1:18877/watch-dive/kr/
+after desktop /watch-dive/ (en-US, JS=False): http://127.0.0.1:18877/watch-dive/
+  Both fallback links clicked: ['http://127.0.0.1:18877/watch-dive/kr/', 'http://127.0.0.1:18877/watch-dive/en/']
+after mobile /qr/ (en-US, JS=True): https://guide.diveroid.com/유저가이드_KR_1차.html
+  document HTTP responses: [[200, 'http://127.0.0.1:18877/qr/'], [200, 'https://guide.diveroid.com/유저가이드_KR_1차.html']]
+after mobile /smartphone-compatibility.html (en-US, JS=True): http://127.0.0.1:18877/smartphone-compatibility.html
+  viewport={'requested': [390, 844], 'inner': [390, 844], 'documentClientWidth': 390, 'documentScrollWidth': 390, 'documentElementWidth': 390}; contrast={'foreground': 'rgb(32, 23, 72)', 'background': 'rgb(246, 250, 252)', 'ratio': 15.6538}; toggle=[False, True, False]
+after mobile /universal-pro-2/ (en-US, JS=True): http://127.0.0.1:18877/universal-pro-2/kr/
+after mobile /universal-pro-mini/ (en-US, JS=True): http://127.0.0.1:18877/universal-pro-mini/kr/
+after mobile /watch-compatibility.html (en-US, JS=True): http://127.0.0.1:18877/watch-compatibility.html
+  viewport={'requested': [390, 844], 'inner': [390, 844], 'documentClientWidth': 390, 'documentScrollWidth': 390, 'documentElementWidth': 390}; contrast=None; toggle=None
+after mobile /watch-dive/ (en-US, JS=True): http://127.0.0.1:18877/watch-dive/en/
+after mobile /watch-dive/ (ko-KR, JS=True): http://127.0.0.1:18877/watch-dive/kr/
+after mobile /watch-dive/ (en-US, JS=False): http://127.0.0.1:18877/watch-dive/
+  Both fallback links clicked: ['http://127.0.0.1:18877/watch-dive/kr/', 'http://127.0.0.1:18877/watch-dive/en/']
